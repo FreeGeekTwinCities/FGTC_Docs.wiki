@@ -1,3 +1,5 @@
+# FGTC Wiki
+
 Welcome to the wiki!
 
 New stuff:

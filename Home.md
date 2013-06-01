@@ -1,4 +1,4 @@
-Welcome to the FGTC_Docs wiki!
+Welcome to the wiki!
 
 Things you can find here:
 * [Sales Info](sales/index)

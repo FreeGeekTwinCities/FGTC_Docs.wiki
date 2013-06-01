@@ -1,4 +1,4 @@
-# Sale Entry and Receipts
+# Sale Entry
 
 There are two ways to enter sales and generate receipts from [[OpenERP]]: the quicker (but less flexible) [Point-of-Sale screen](#pos), and the more in-depth [Sales Order screen](#sales_order).
 

@@ -11,6 +11,7 @@ Documentation areas:
 * [Testing](testing/index)
 * [Build](build/index)
 * [Sales](sales/index)
+* [Outreach](outreach)
 
 Other things you can find here:
 * [Meeting Minutes](minutes/index)

@@ -1,7 +1,7 @@
 There are two ways to enter sales and generate receipts from [[OpenERP]]: the quicker (but less flexible) [Point-of-Sale screen](#pos), and the more in-depth [Sales Order screen](#sales_order).
 
 # <a name="pos">Point-of-Sale (POS)</a>
-Point-of-Sale (POS) is the quicker/simpler way to enter sales; however, it's not as flexible as the Sales Order method (e.g. it's not possible to enter customer information with the sale).
+Point-of-Sale (POS) is the quicker/simpler way to enter sales; however, it's not as flexible as the [Sales Order method](#sales_order) (e.g. it's not possible to enter customer information with the sale).
 
 ## To begin using the POS:
 

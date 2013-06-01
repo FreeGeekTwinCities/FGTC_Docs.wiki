@@ -20,7 +20,7 @@ Point-of-Sale (POS) is the quicker/simpler way to enter sales; however, it's not
 ### To remove an item:
 
 * Select the item from the left-hand list
-* Click the Delete button 
+* Click the Delete button ![Delete](sales/delete-symbol.png)
 
 ### To change item quantity:
 
@@ -40,6 +40,8 @@ Point-of-Sale (POS) is the quicker/simpler way to enter sales; however, it's not
 * Click the Disc button
 * Use the on-screen numbers to enter the discount (in percent) 
 
+![POS discount entry](sales/start_point_of_sale_-_openerp.png)
+
 # <a name="sales_order">Sales Order</a>
 To enter a sales order:
 
@@ -48,8 +50,14 @@ To enter a sales order:
 * Select Sales Orders from the left-hand menu and click Create
 * Start entering the customer's name - existing customers (e.g. volunteers) should show up in the list; if it's a new customer, you can choose to create a new “account” for that customer (TIP: use “Create and Edit” to enter info like email or address) 
 
+![Create Customer](sales/openerp-createcustomer.png)
+
 * Click Add an item and enter the item type, quantity, and price (if you get a “Not enough stock” error, just ignore that - it just means we haven't updated our inventory yet!) 
+
+![Add Item](sales/openerp-orderline.png)
 
 * Click Save & New to enter more items, or Save & Close when you've entered the last item
 * Click Confirm Sale, then View Invoice and Validate
 * Click Register Payment to receive payment for the order - enter the payment details, then click Pay 
+
+![Register Payment](sales/openerp-payinvoice.png)

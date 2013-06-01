@@ -1,4 +1,4 @@
-There are two ways to enter sales and generate receipts from [[OpenERP]]: the quicker (but less flexible) [Point-of-Sale screen](#pos), and the more in-depth Sales screen
+There are two ways to enter sales and generate receipts from [[OpenERP]]: the quicker (but less flexible) [Point-of-Sale screen](#pos), and the more in-depth [Sales Order screen](#sales_order).
 
 # <a name="pos">Point-of-Sale (POS)</a>
 Point-of-Sale (POS) is the quicker/simpler way to enter sales; however, it's not as flexible as the Sales Order method (e.g. it's not possible to enter customer information with the sale).
@@ -39,3 +39,17 @@ Point-of-Sale (POS) is the quicker/simpler way to enter sales; however, it's not
 * Select the item
 * Click the Disc button
 * Use the on-screen numbers to enter the discount (in percent) 
+
+# <a name="sales_order">Sales Order</a>
+To enter a sales order:
+
+* Log in to OpenERP
+* Select Sales from the top menu
+* Select Sales Orders from the left-hand menu and click Create
+* Start entering the customer's name - existing customers (e.g. volunteers) should show up in the list; if it's a new customer, you can choose to create a new “account” for that customer (TIP: use “Create and Edit” to enter info like email or address) 
+
+* Click Add an item and enter the item type, quantity, and price (if you get a “Not enough stock” error, just ignore that - it just means we haven't updated our inventory yet!) 
+
+* Click Save & New to enter more items, or Save & Close when you've entered the last item
+* Click Confirm Sale, then View Invoice and Validate
+* Click Register Payment to receive payment for the order - enter the payment details, then click Pay 

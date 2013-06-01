@@ -1,6 +1,10 @@
 Welcome to the wiki!
 
-Things you can find here:
+New stuff:
+* [Moving to OpenERP, Part 2: Sales](openerp-sales)
+* [Moving to OpenERP, Part 1: Portero](portero)
+
+Other things you can find here:
 * [Sales Info](sales/index)
 * [Meeting Minutes](minutes/index)
 * [New Volunteer Tour](tour)

@@ -14,6 +14,6 @@ Documentation areas:
 * [Outreach](outreach)
 
 Other things you can find here:
-* [Meeting Minutes](minutes/index)
+* [Meeting Minutes](minutes)
 * [New Volunteer Tour](tour)
 * [New Volunteer Tips](new volunteer tips)

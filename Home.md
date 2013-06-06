@@ -15,5 +15,5 @@ Documentation areas:
 
 Other things you can find here:
 * [Meeting Minutes](wiki/minutes/index)
-* [New Volunteer Tour](tour)
+* [New Volunteer Tour](wiki/tour)
 * [New Volunteer Tips](new volunteer tips)

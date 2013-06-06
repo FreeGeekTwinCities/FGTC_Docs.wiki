@@ -4,7 +4,7 @@ Source materials:
 * Free Geek Portland bylaws: http://wiki.freegeek.org/index.php/Free_Geek_Bylaws
 * Free Geek Michiana bylaws: http://www.freegeekmichiana.org/bylaws.html
 
-These Bylaws of Free Geek Twin Cities, Inc. (the “Corporation”) are intended to conform to the mandatory requirements of the Minnesota Nonprofit Corporations Act, as amended (the “Act”). Any ambiguity arising between the Bylaws and the discretionary provisions of the Act shall be resolved in favor of the application of the Act.
+These Bylaws of Free Geek Twin Cities, Inc. (the “Corporation”) are intended to conform to the mandatory requirements of the [Minnesota Nonprofit Corporations Act](https://www.revisor.mn.gov/statutes/?id=317A), as amended (the “Act”). Any ambiguity arising between the Bylaws and the discretionary provisions of the Act shall be resolved in favor of the application of the Act.
 
 # ARTICLE I : NAME AND PURPOSE
 ## Section 1 : Name
@@ -141,27 +141,28 @@ Section 5. Gifts
 
 The Board may accept on behalf of the Corporation any contribution, gift, bequest or devise for the general purpose of the Corporation, and any such contribution, gift, bequest, or devise is subject to the Board's acceptance.
 
-ARTICLE VIII: AMENDMENTS
+# ARTICLE VIII: AMENDMENTS
+
 These Bylaws may be amended by a majority vote of the Board then in office at any regular or special meeting of the Board provided the notice given for such meeting indicates that such amendments will be considered.
 
-ARTICLE IX: INDEMNIFICATION
-Section 1. Directors and Officers
+# ARTICLE IX: INDEMNIFICATION
+## Section 1. Directors and Officers
 
 The Corporation shall indemnify, to the fullest extent provided in the Act, any Director or Officer who was or is a Party or is threatened to be made a Party to any Proceeding (other than an action by or in the right of the Corporation) by reason of or arising from the fact that such person is or was a Director or Officer of the Corporation. The determination and authorization of indemnification shall be made as provided in the Act.
 
-Section 2. Advance of Expenses
+## Section 2. Advance of Expenses
 
 The Corporation may pay for or reimburse the reasonable Expenses incurred by a Director or Officer who is a Party to a Proceeding in advance of final disposition of the Proceeding as provided in the Act.
 
-Section 3. Insurance
+## Section 3. Insurance
 
 At the discretion of the Board, the Corporation may purchase and maintain insurance on behalf of any person who is or was a Director or Officer of the Corporation against any Liability asserted against such person and incurred by such person in any such capacity, or arising out of such person's status as such, whether or not the Corporation would have the power to indemnify such person against such Liability under the provisions of this Article.
 
-Section 4. Purpose and Exclusivity
+## Section 4. Purpose and Exclusivity
 
 The indemnification referred to in the various sections of this Article shall be deemed to be in addition to and not in lieu of any other rights to which those indemnified may be entitled under any statute, rule of law or equity, provision of the Articles of Incorporation, agreement, vote of the Board or otherwise.
 
-Section 5. Definitions
+## Section 5. Definitions
 
 The terms used in this Article shall have the same meanings given them in the Act.
 

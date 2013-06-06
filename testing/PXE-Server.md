@@ -10,7 +10,7 @@ In the Test room, we have a CentOS 5 server that enables booting machines over t
 * Create the /tftpboot and /tftpboot/pxelinux.cfg directories.
 * From the syslinux tar file, copy pxelinux.0 and vesamenu.c32, to /tftpboot/.
 * Copy fgtc.jpg, or whatever graphic you want to use for the menu background, to /tftpboot/.
-* Create the /tftpboot/pxelinux.cfg/default file. This creates the menu that the PXE clients display. I'm not consistent about the using all upper or lower case for the various menu options; sue me:
+* Create the [/tftpboot/pxelinux.cfg/default](testing/pxelinux.cfg) file. This creates the menu that the PXE clients display. I'm not consistent about the using all upper or lower case for the various menu options; sue me:
 * Notice that the menu defaults to memtest (specified in the first section). For systems that are dedicated to specific tasks, such as running memtest or DBAN, you should create a different menu file that defaults to that machine's task. To do so, copy the default file to a file whose name is 01- followed by the MAC address of the machine that will use it. For example, if the MAC address of a system dedicated to running DBAN is 88:99:AA:BB:CC:DD, copy default to 01-88-99-aa-bb-cc-dd; then edit 01-88-99-aa-bb-cc-dd, and change the DEFAULT to DBAN, and perhaps reduce TIMEOUT to 30 (3 seconds). This way, those machines will automatically load their assigned OS/utility, but will still briefly display the menu in case you want to run something else. This also allows setting the TIMEOUT to a larger number in the default file, making it easier for human interaction, without adding unnecessary waiting time for the dedicated systems.
 
 # Setting up the menu choices

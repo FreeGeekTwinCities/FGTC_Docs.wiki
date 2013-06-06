@@ -8,7 +8,7 @@ New stuff:
 
 Documentation areas:
 * [Recycling](recycling/index)
-* [Testing](testing/index)
+* [Testing](testing)
 * [Build](build/index)
 * [Sales](sales/index)
 * [Outreach](outreach)

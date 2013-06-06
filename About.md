@@ -1,7 +1,7 @@
 # About This Wiki
 ## What is a Wiki
 
-According to Wikipedia (probably the best-known wiki):
+According to [Wikipedia](http://wikipedia.org) (probably the best-known wiki):
 
 > A wiki enables communities to write documents collaboratively, using a simple markup language and a web browser. A single page in a wiki website is referred to as a “wiki page”, while the entire collection of pages, which are usually well interconnected by hyperlinks, is “the wiki”. A wiki is essentially a database for creating, browsing, and searching through information.
 

@@ -11,7 +11,7 @@ If you are the type that does not like to bother reading instructions you can ju
 
 There are some editing buttons above the content box that will add the proper markup code to create bold text, links, lists, etc.
 
-If you worry about screwing up, you can practice on a page called the sandbox.
+If you worry about screwing up, you can practice on a page called the [sandbox](sandbox).
 
 ## Why use a Wiki
 

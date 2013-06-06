@@ -117,10 +117,10 @@ Section 3. The Free Geek Community Council
 
 The Free Geek Community Council (the “Council”) shall be organized from members of the Free Geek community. The function of the Council is to provide general guidance and vision to Free Geek. This includes both short term and long term vision and goals. The Council shall meet to elect members to the Board at least once per year. The Council shall not have the authority to act for or on behalf of the Board.
 
-ARTICLE VI: RIGHT OF PARTICIPATION
+# ARTICLE VI: RIGHT OF PARTICIPATION
 No person shall be denied the services or facilities of this organization or be excluded from participation or service herein because of race, age, color, sex, creed, religion, handicap, or national origin, and discrimination of any kind in respect hereof is expressly prohibited.
 
-ARTICLE VII: DEPOSITORIES, SIGNATURES AND SEAL
+# ARTICLE VII: DEPOSITORIES, SIGNATURES AND SEAL
 Section 1. Depositories
 
 All funds of the Corporation shall be deposited in the name of the Corporation in such bank, banks or other financial institutions as the Board may from time to time designate and shall be drawn on checks, drafts or other orders signed on behalf of the Corporation by the Treasurer and/or such other person or persons as the Board may from time to time designate.

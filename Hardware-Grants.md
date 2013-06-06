@@ -6,7 +6,7 @@ Eligibility requirements may include:
 
 * Being a recognized non-profit organization (for instance, [searching the MN Secretary of State site](http://da.sos.state.mn.us/minnesota/corp_inquiry-find.asp) should show an “Entity Type” of NP)
 * Being a member of another eligible organization type (FG Portland includes: Schools, Churches, Community centers, Social change organizations, and Worker collectives)
-* Adhering to a non-discrimination policy similar to our own
+* Adhering to a non-discrimination policy similar to [our own policy](Bylaws#article-vi-right-of-participation)
 
 This means that we would not do outright grants to the following:
 

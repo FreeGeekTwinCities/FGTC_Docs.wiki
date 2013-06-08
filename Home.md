@@ -7,11 +7,11 @@ New stuff:
 * [Moving to OpenERP, Part 1: Portero](portero)
 
 Documentation areas:
-* [Recycling](recycling/index)
+* [Recycling](wiki/recycling)
 * [Testing](wiki/testing)
-* [Build](build/index)
-* [Sales](sales/index)
-* [Outreach](outreach)
+* [Build](wiki/build)
+* [Sales](wiki/sales)
+* [Outreach](wiki/outreach)
 
 Other things you can find here:
 * [Meeting Minutes](wiki/minutes/index)

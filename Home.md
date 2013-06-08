@@ -2,7 +2,7 @@
 
 Welcome to the [wiki](about)!
 
-If you're new to wikis (or just _this_ wiki), you can learn to edit things in the [Sandbox](/wiki/sandbox).
+If you're new to wikis (or just _this_ wiki), you can learn to edit things in the [Sandbox](sandbox).
 
 ## New(-ish) Stuff
 * [Moving to OpenERP, Part 2: Sales](openerp-sales)

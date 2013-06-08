@@ -2,7 +2,11 @@
 
 Along the lines of Mozilla's [Open Badges project](http://www.openbadges.org/), it would be nice to recognize our volunteers' milestones in learning (and teaching?)
 
-## Testing
+## Setting up an Achievement
+
+## Possible Achievements
+
+### Testing
 
 * Desktop evaluation
 * Laptop evaluation
@@ -13,4 +17,7 @@ Along the lines of Mozilla's [Open Badges project](http://www.openbadges.org/), 
 * Printers
 * Other
 
-## Build
+### Build
+
+* Completed Desktop
+* Completed Laptop

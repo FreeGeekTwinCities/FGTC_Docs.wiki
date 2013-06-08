@@ -1,9 +1,9 @@
-# Documentation Areas
+# Topics
 
-* Intake
-* Recycling
-* Testing
-* Build
-* Sales
-* Outreach
-* Administrative
+* [Intake](/wiki/intake)
+* [Recycling](/wiki/recycling)
+* [Testing](/wiki/testing)
+* [Build](/wiki/build)
+* [Sales](/wiki/sales)
+* [Outreach](/wiki/outreach)
+* [Administrative](/wiki/admin)

@@ -12,3 +12,4 @@ If you're new to wikis (or just _this_ wiki), you can learn to edit things in th
 * [Meeting Minutes](wiki/minutes/index)
 * [New Volunteer Tour](wiki/tour)
 * [New Volunteer Tips](new volunteer tips)
+* [The Changelog](changelog)

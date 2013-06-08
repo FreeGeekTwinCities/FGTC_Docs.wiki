@@ -12,4 +12,4 @@ Development of Portero is hosted on [GitHub](http://github.com/freegeektwincitie
 
 ## Feature Requests
 
-* Achievements/Badges for volunteers
+* [Achievements/Badges for volunteers](achievement-tracking)

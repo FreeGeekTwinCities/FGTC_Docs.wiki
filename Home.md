@@ -1,6 +1,6 @@
 # FGTC Wiki
 
-Welcome to the [wiki](wiki/about)!
+Welcome to the [wiki](about)!
 
 New stuff:
 * [Moving to OpenERP, Part 2: Sales](openerp-sales)

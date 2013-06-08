@@ -4,4 +4,13 @@ Along the lines of Mozilla's [Open Badges project](http://www.openbadges.org/), 
 
 ## Testing
 
+* Desktop evaluation
+* Laptop evaluation
+* RAM testing
+* DBAN / data destruction
+* Spiking hard drives
+* Optical drives
+* Printers
+* Other
+
 ## Build

@@ -1,3 +1,3 @@
-Enterprise Resource Planning (or ERP) software tries to store all of an organization's important data in one place to give a better picture of what's going on in the whole organization - here at FGTC, we use the [OpenERP](http://openerp.com) software package, with [Portero](wiki/portero) as a simplified "front-end" to allow volunteers to track their time volunteered.
+Enterprise Resource Planning (or ERP) software tries to store all of an organization's important data in one place to give a better picture of what's going on in the whole organization - here at FGTC, we use the [OpenERP](http://openerp.com) software package, with [Portero](portero) as a simplified "front-end" to allow volunteers to track their time volunteered.
 
 ![What is ERP](http://www.acsonnet.com/images/erp-image.jpg)

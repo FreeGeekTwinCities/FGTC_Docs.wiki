@@ -1,1 +1,3 @@
 Learning to use the wiki? Feel free to play with editing here... 
+
+![Sandbox](Bucket_in_the_sand.svg)

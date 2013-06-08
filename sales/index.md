@@ -1,3 +1,3 @@
 Sales (Thrift Store) instructions & information:
-* [Order Entry & Receipts](order entry and receipts)
+* [Order Entry & Receipts](Sales-and-Receipts)
 * [Pricing](pricing)

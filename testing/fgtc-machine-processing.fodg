@@ -1,0 +1,937 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<office:document xmlns:office="urn:oasis:names:tc:opendocument:xmlns:office:1.0" xmlns:style="urn:oasis:names:tc:opendocument:xmlns:style:1.0" xmlns:text="urn:oasis:names:tc:opendocument:xmlns:text:1.0" xmlns:table="urn:oasis:names:tc:opendocument:xmlns:table:1.0" xmlns:draw="urn:oasis:names:tc:opendocument:xmlns:drawing:1.0" xmlns:fo="urn:oasis:names:tc:opendocument:xmlns:xsl-fo-compatible:1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:meta="urn:oasis:names:tc:opendocument:xmlns:meta:1.0" xmlns:number="urn:oasis:names:tc:opendocument:xmlns:datastyle:1.0" xmlns:presentation="urn:oasis:names:tc:opendocument:xmlns:presentation:1.0" xmlns:svg="urn:oasis:names:tc:opendocument:xmlns:svg-compatible:1.0" xmlns:chart="urn:oasis:names:tc:opendocument:xmlns:chart:1.0" xmlns:dr3d="urn:oasis:names:tc:opendocument:xmlns:dr3d:1.0" xmlns:math="http://www.w3.org/1998/Math/MathML" xmlns:form="urn:oasis:names:tc:opendocument:xmlns:form:1.0" xmlns:script="urn:oasis:names:tc:opendocument:xmlns:script:1.0" xmlns:config="urn:oasis:names:tc:opendocument:xmlns:config:1.0" xmlns:ooo="http://openoffice.org/2004/office" xmlns:ooow="http://openoffice.org/2004/writer" xmlns:oooc="http://openoffice.org/2004/calc" xmlns:dom="http://www.w3.org/2001/xml-events" xmlns:xforms="http://www.w3.org/2002/xforms" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:smil="urn:oasis:names:tc:opendocument:xmlns:smil-compatible:1.0" xmlns:anim="urn:oasis:names:tc:opendocument:xmlns:animation:1.0" xmlns:rpt="http://openoffice.org/2005/report" xmlns:of="urn:oasis:names:tc:opendocument:xmlns:of:1.2" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:grddl="http://www.w3.org/2003/g/data-view#" xmlns:officeooo="http://openoffice.org/2009/office" xmlns:tableooo="http://openoffice.org/2009/table" xmlns:drawooo="http://openoffice.org/2010/draw" xmlns:calcext="urn:org:documentfoundation:names:experimental:calc:xmlns:calcext:1.0" xmlns:field="urn:openoffice:names:experimental:ooo-ms-interop:xmlns:field:1.0" xmlns:formx="urn:openoffice:names:experimental:ooxml-odf-interop:xmlns:form:1.0" xmlns:css3t="http://www.w3.org/TR/css3-text/" office:version="1.2" office:mimetype="application/vnd.oasis.opendocument.graphics">
+ <office:meta><meta:initial-creator>petre </meta:initial-creator><meta:creation-date>2011-02-03T20:04:06</meta:creation-date><dc:date>2012-02-03T15:20:21</dc:date><dc:creator>OEM user)</dc:creator><meta:editing-duration>PT08H25M09S</meta:editing-duration><meta:editing-cycles>9</meta:editing-cycles><meta:generator>LibreOffice/4.0.2.2$Linux_X86_64 LibreOffice_project/400m0$Build-2</meta:generator><meta:document-statistic meta:object-count="100"/></office:meta>
+ <office:settings>
+  <config:config-item-set config:name="ooo:view-settings">
+   <config:config-item config:name="VisibleAreaTop" config:type="int">-13968</config:config-item>
+   <config:config-item config:name="VisibleAreaLeft" config:type="int">-2853</config:config-item>
+   <config:config-item config:name="VisibleAreaWidth" config:type="int">19110</config:config-item>
+   <config:config-item config:name="VisibleAreaHeight" config:type="int">11267</config:config-item>
+   <config:config-item-map-indexed config:name="Views">
+    <config:config-item-map-entry>
+     <config:config-item config:name="ViewId" config:type="string">view1</config:config-item>
+     <config:config-item config:name="GridIsVisible" config:type="boolean">true</config:config-item>
+     <config:config-item config:name="GridIsFront" config:type="boolean">false</config:config-item>
+     <config:config-item config:name="IsSnapToGrid" config:type="boolean">false</config:config-item>
+     <config:config-item config:name="IsSnapToPageMargins" config:type="boolean">true</config:config-item>
+     <config:config-item config:name="IsSnapToSnapLines" config:type="boolean">false</config:config-item>
+     <config:config-item config:name="IsSnapToObjectFrame" config:type="boolean">false</config:config-item>
+     <config:config-item config:name="IsSnapToObjectPoints" config:type="boolean">false</config:config-item>
+     <config:config-item config:name="IsPlusHandlesAlwaysVisible" config:type="boolean">false</config:config-item>
+     <config:config-item config:name="IsFrameDragSingles" config:type="boolean">true</config:config-item>
+     <config:config-item config:name="EliminatePolyPointLimitAngle" config:type="int">1500</config:config-item>
+     <config:config-item config:name="IsEliminatePolyPoints" config:type="boolean">false</config:config-item>
+     <config:config-item config:name="VisibleLayers" config:type="base64Binary">//////////////////////////////////////////8=</config:config-item>
+     <config:config-item config:name="PrintableLayers" config:type="base64Binary">//////////////////////////////////////////8=</config:config-item>
+     <config:config-item config:name="LockedLayers" config:type="base64Binary"/>
+     <config:config-item config:name="NoAttribs" config:type="boolean">false</config:config-item>
+     <config:config-item config:name="NoColors" config:type="boolean">true</config:config-item>
+     <config:config-item config:name="RulerIsVisible" config:type="boolean">true</config:config-item>
+     <config:config-item config:name="PageKind" config:type="short">0</config:config-item>
+     <config:config-item config:name="SelectedPage" config:type="short">0</config:config-item>
+     <config:config-item config:name="IsLayerMode" config:type="boolean">true</config:config-item>
+     <config:config-item config:name="IsDoubleClickTextEdit" config:type="boolean">true</config:config-item>
+     <config:config-item config:name="IsClickChangeRotation" config:type="boolean">false</config:config-item>
+     <config:config-item config:name="SlidesPerRow" config:type="short">4</config:config-item>
+     <config:config-item config:name="EditModeStandard" config:type="int">0</config:config-item>
+     <config:config-item config:name="EditModeNotes" config:type="int">0</config:config-item>
+     <config:config-item config:name="EditModeHandout" config:type="int">1</config:config-item>
+     <config:config-item config:name="VisibleAreaTop" config:type="int">-13968</config:config-item>
+     <config:config-item config:name="VisibleAreaLeft" config:type="int">-2853</config:config-item>
+     <config:config-item config:name="VisibleAreaWidth" config:type="int">17744</config:config-item>
+     <config:config-item config:name="VisibleAreaHeight" config:type="int">10325</config:config-item>
+     <config:config-item config:name="GridCoarseWidth" config:type="int">1270</config:config-item>
+     <config:config-item config:name="GridCoarseHeight" config:type="int">1270</config:config-item>
+     <config:config-item config:name="GridFineWidth" config:type="int">635</config:config-item>
+     <config:config-item config:name="GridFineHeight" config:type="int">635</config:config-item>
+     <config:config-item config:name="GridSnapWidthXNumerator" config:type="int">635</config:config-item>
+     <config:config-item config:name="GridSnapWidthXDenominator" config:type="int">1</config:config-item>
+     <config:config-item config:name="GridSnapWidthYNumerator" config:type="int">635</config:config-item>
+     <config:config-item config:name="GridSnapWidthYDenominator" config:type="int">1</config:config-item>
+     <config:config-item config:name="IsAngleSnapEnabled" config:type="boolean">false</config:config-item>
+     <config:config-item config:name="SnapAngle" config:type="int">1500</config:config-item>
+     <config:config-item config:name="ZoomOnPage" config:type="boolean">false</config:config-item>
+    </config:config-item-map-entry>
+   </config:config-item-map-indexed>
+  </config:config-item-set>
+  <config:config-item-set config:name="ooo:configuration-settings">
+   <config:config-item config:name="ApplyUserData" config:type="boolean">true</config:config-item>
+   <config:config-item config:name="BitmapTableURL" config:type="string">$(user)/config/standard.sob</config:config-item>
+   <config:config-item config:name="CharacterCompressionType" config:type="short">0</config:config-item>
+   <config:config-item config:name="ColorTableURL" config:type="string">$(user)/config/standard.soc</config:config-item>
+   <config:config-item config:name="DashTableURL" config:type="string">$(user)/config/standard.sod</config:config-item>
+   <config:config-item config:name="DefaultTabStop" config:type="int">1270</config:config-item>
+   <config:config-item-map-indexed config:name="ForbiddenCharacters">
+    <config:config-item-map-entry>
+     <config:config-item config:name="Language" config:type="string">en</config:config-item>
+     <config:config-item config:name="Country" config:type="string">US</config:config-item>
+     <config:config-item config:name="Variant" config:type="string"/>
+     <config:config-item config:name="BeginLine" config:type="string"/>
+     <config:config-item config:name="EndLine" config:type="string"/>
+    </config:config-item-map-entry>
+   </config:config-item-map-indexed>
+   <config:config-item config:name="GradientTableURL" config:type="string">$(user)/config/standard.sog</config:config-item>
+   <config:config-item config:name="HatchTableURL" config:type="string">$(user)/config/standard.soh</config:config-item>
+   <config:config-item config:name="IsKernAsianPunctuation" config:type="boolean">false</config:config-item>
+   <config:config-item config:name="IsPrintBooklet" config:type="boolean">false</config:config-item>
+   <config:config-item config:name="IsPrintBookletBack" config:type="boolean">true</config:config-item>
+   <config:config-item config:name="IsPrintBookletFront" config:type="boolean">true</config:config-item>
+   <config:config-item config:name="IsPrintDate" config:type="boolean">false</config:config-item>
+   <config:config-item config:name="IsPrintFitPage" config:type="boolean">false</config:config-item>
+   <config:config-item config:name="IsPrintHiddenPages" config:type="boolean">true</config:config-item>
+   <config:config-item config:name="IsPrintPageName" config:type="boolean">false</config:config-item>
+   <config:config-item config:name="IsPrintTilePage" config:type="boolean">false</config:config-item>
+   <config:config-item config:name="IsPrintTime" config:type="boolean">false</config:config-item>
+   <config:config-item config:name="LineEndTableURL" config:type="string">$(user)/config/standard.soe</config:config-item>
+   <config:config-item config:name="LoadReadonly" config:type="boolean">false</config:config-item>
+   <config:config-item config:name="MeasureUnit" config:type="short">7</config:config-item>
+   <config:config-item config:name="PageNumberFormat" config:type="int">4</config:config-item>
+   <config:config-item config:name="ParagraphSummation" config:type="boolean">false</config:config-item>
+   <config:config-item config:name="PrintQuality" config:type="int">0</config:config-item>
+   <config:config-item config:name="PrinterIndependentLayout" config:type="string">low-resolution</config:config-item>
+   <config:config-item config:name="PrinterName" config:type="string">HP-LaserJet-M1536dnf-MFP</config:config-item>
+   <config:config-item config:name="PrinterSetup" config:type="base64Binary">jQH+/0hQLUxhc2VySmV0LU0xNTM2ZG5mLU1GUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQ1VQUzpIUC1MYXNlckpldC1NMTUzNmRuZi1NRlAAAAAWAAMAswAAAAAAAAAIAFZUAAAkbQAASm9iRGF0YSAxCnByaW50ZXI9SFAtTGFzZXJKZXQtTTE1MzZkbmYtTUZQCm9yaWVudGF0aW9uPVBvcnRyYWl0CmNvcGllcz0xCm1hcmdpbmRhanVzdG1lbnQ9MCwwLDAsMApjb2xvcmRlcHRoPTI0CnBzbGV2ZWw9MApwZGZkZXZpY2U9MQpjb2xvcmRldmljZT0wClBQRENvbnRleERhdGEKUGFnZVNpemU6TGV0dGVyAAASAENPTVBBVF9EVVBMRVhfTU9ERQoARFVQTEVYX09GRg==</config:config-item>
+   <config:config-item config:name="SaveVersionOnClose" config:type="boolean">false</config:config-item>
+   <config:config-item config:name="ScaleDenominator" config:type="int">1</config:config-item>
+   <config:config-item config:name="ScaleNumerator" config:type="int">1</config:config-item>
+   <config:config-item config:name="UpdateFromTemplate" config:type="boolean">true</config:config-item>
+  </config:config-item-set>
+ </office:settings>
+ <office:scripts>
+  <office:script script:language="ooo:Basic">
+   <ooo:libraries xmlns:ooo="http://openoffice.org/2004/office" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+  </office:script>
+ </office:scripts>
+ <office:styles>
+  <draw:gradient draw:name="Gradient_20_7" draw:display-name="Gradient 7" draw:style="linear" draw:start-color="#000000" draw:end-color="#ffffff" draw:start-intensity="100%" draw:end-intensity="100%" draw:angle="0" draw:border="0%"/>
+  <draw:hatch draw:name="Hatch_20_1" draw:display-name="Hatch 1" draw:style="single" draw:color="#000000" draw:distance="0.02cm" draw:rotation="0"/>
+  <draw:fill-image draw:name="Bitmape_20_1" draw:display-name="Bitmape 1">
+   <office:binary-data>iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAADAFBMVEUAAAAAAIAAgAAAgICA
+    AACAAICAgACAgIDAwMAAAP8A/wAA////AAD/AP///wD///8AAAAzAABmAACZAADMAAD/AAAA
+    MwAzMwBmMwCZMwDMMwD/MwAAZgAzZgBmZgCZZgDMZgD/ZgAAmQAzmQBmmQCZmQDMmQD/mQAA
+    zAAzzABmzACZzADMzAD/zAAA/wAz/wBm/wCZ/wDM/wD//wAAADMzADNmADOZADPMADP/ADMA
+    MzMzMzNmMzOZMzPMMzP/MzMAZjMzZjNmZjOZZjPMZjP/ZjMAmTMzmTNmmTOZmTPMmTP/mTMA
+    zDMzzDNmzDOZzDPMzDP/zDMA/zMz/zNm/zOZ/zPM/zP//zMAAGYzAGZmAGaZAGbMAGb/AGYA
+    M2YzM2ZmM2aZM2bMM2b/M2YAZmYzZmZmZmaZZmbMZmb/ZmYAmWYzmWZmmWaZmWbMmWb/mWYA
+    zGYzzGZmzGaZzGbMzGb/zGYA/2Yz/2Zm/2aZ/2bM/2b//2YAAJkzAJlmAJmZAJnMAJn/AJkA
+    M5kzM5lmM5mZM5nMM5n/M5kAZpkzZplmZpmZZpnMZpn/ZpkAmZkzmZlmmZmZmZnMmZn/mZkA
+    zJkzzJlmzJmZzJnMzJn/zJkA/5kz/5lm/5mZ/5nM/5n//5kAAMwzAMxmAMyZAMzMAMz/AMwA
+    M8wzM8xmM8yZM8zMM8z/M8wAZswzZsxmZsyZZszMZsz/ZswAmcwzmcxmmcyZmczMmcz/mcwA
+    zMwzzMxmzMyZzMzMzMz/zMwA/8wz/8xm/8yZ/8zM/8z//8wAAP8zAP9mAP+ZAP/MAP//AP8A
+    M/8zM/9mM/+ZM//MM///M/8AZv8zZv9mZv+ZZv/MZv//Zv8Amf8zmf9mmf+Zmf/Mmf//mf8A
+    zP8zzP9mzP+ZzP/MzP//zP8A//8z//9m//+Z///M//////8AuP8AAAAAAAAAAAAAAAAAAAAA
+    AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC4
+    0k8YAAAAFklEQVR4nGPgJwAYRhWMKhhVMFIVAADLVTwBNA/g8AAAAABJRU5ErkJggg==
+   </office:binary-data>
+  </draw:fill-image>
+  <draw:marker draw:name="Arrow" svg:viewBox="0 0 20 30" svg:d="m10 0-10 30h20z"/>
+  <draw:stroke-dash draw:name="Dash_20_2" draw:display-name="Dash 2" draw:style="rect" draw:dots1="1" draw:dots1-length="0.02cm" draw:dots2="1" draw:dots2-length="0.02cm" draw:distance="0.02cm"/>
+  <style:default-style style:family="graphic">
+   <style:graphic-properties fo:wrap-option="no-wrap"/>
+   <style:paragraph-properties style:text-autospace="ideograph-alpha" style:punctuation-wrap="simple" style:line-break="strict" style:writing-mode="lr-tb" style:font-independent-line-spacing="false">
+    <style:tab-stops/>
+   </style:paragraph-properties>
+   <style:text-properties style:use-window-font-color="true" fo:font-family="&apos;Times New Roman&apos;" style:font-family-generic="roman" style:font-pitch="variable" fo:font-size="24pt" fo:language="en" fo:country="US" style:font-family-asian="&apos;DejaVu Sans&apos;" style:font-family-generic-asian="system" style:font-pitch-asian="variable" style:font-size-asian="24pt" style:language-asian="zh" style:country-asian="CN" style:font-family-complex="&apos;DejaVu Sans&apos;" style:font-family-generic-complex="system" style:font-pitch-complex="variable" style:font-size-complex="24pt" style:language-complex="hi" style:country-complex="IN"/>
+  </style:default-style>
+  <style:style style:name="standard" style:family="graphic">
+   <style:graphic-properties draw:stroke="solid" draw:stroke-dash="Dash_20_2" svg:stroke-width="0cm" svg:stroke-color="#000000" draw:marker-start-width="0.3cm" draw:marker-start-center="false" draw:marker-end-width="0.3cm" draw:marker-end-center="false" draw:fill="solid" draw:fill-color="#99ccff" draw:fill-gradient-name="Gradient_20_7" draw:fill-hatch-name="Hatch_20_1" draw:fill-image-name="Bitmape_20_1" draw:textarea-horizontal-align="left" fo:padding-top="0.125cm" fo:padding-bottom="0.125cm" fo:padding-left="0.25cm" fo:padding-right="0.25cm" draw:shadow="hidden" draw:shadow-offset-x="0.3cm" draw:shadow-offset-y="0.3cm" draw:shadow-color="#808080">
+    <text:list-style style:name="standard">
+     <text:list-level-style-bullet text:level="1" text:bullet-char="●">
+      <style:list-level-properties/>
+      <style:text-properties fo:font-family="StarSymbol" style:use-window-font-color="true" fo:font-size="45%"/>
+     </text:list-level-style-bullet>
+     <text:list-level-style-bullet text:level="2" text:bullet-char="●">
+      <style:list-level-properties text:space-before="0.6cm" text:min-label-width="0.6cm"/>
+      <style:text-properties fo:font-family="StarSymbol" style:use-window-font-color="true" fo:font-size="45%"/>
+     </text:list-level-style-bullet>
+     <text:list-level-style-bullet text:level="3" text:bullet-char="●">
+      <style:list-level-properties text:space-before="1.2cm" text:min-label-width="0.6cm"/>
+      <style:text-properties fo:font-family="StarSymbol" style:use-window-font-color="true" fo:font-size="45%"/>
+     </text:list-level-style-bullet>
+     <text:list-level-style-bullet text:level="4" text:bullet-char="●">
+      <style:list-level-properties text:space-before="1.8cm" text:min-label-width="0.6cm"/>
+      <style:text-properties fo:font-family="StarSymbol" style:use-window-font-color="true" fo:font-size="45%"/>
+     </text:list-level-style-bullet>
+     <text:list-level-style-bullet text:level="5" text:bullet-char="●">
+      <style:list-level-properties text:space-before="2.4cm" text:min-label-width="0.6cm"/>
+      <style:text-properties fo:font-family="StarSymbol" style:use-window-font-color="true" fo:font-size="45%"/>
+     </text:list-level-style-bullet>
+     <text:list-level-style-bullet text:level="6" text:bullet-char="●">
+      <style:list-level-properties text:space-before="3cm" text:min-label-width="0.6cm"/>
+      <style:text-properties fo:font-family="StarSymbol" style:use-window-font-color="true" fo:font-size="45%"/>
+     </text:list-level-style-bullet>
+     <text:list-level-style-bullet text:level="7" text:bullet-char="●">
+      <style:list-level-properties text:space-before="3.6cm" text:min-label-width="0.6cm"/>
+      <style:text-properties fo:font-family="StarSymbol" style:use-window-font-color="true" fo:font-size="45%"/>
+     </text:list-level-style-bullet>
+     <text:list-level-style-bullet text:level="8" text:bullet-char="●">
+      <style:list-level-properties text:space-before="4.2cm" text:min-label-width="0.6cm"/>
+      <style:text-properties fo:font-family="StarSymbol" style:use-window-font-color="true" fo:font-size="45%"/>
+     </text:list-level-style-bullet>
+     <text:list-level-style-bullet text:level="9" text:bullet-char="●">
+      <style:list-level-properties text:space-before="4.8cm" text:min-label-width="0.6cm"/>
+      <style:text-properties fo:font-family="StarSymbol" style:use-window-font-color="true" fo:font-size="45%"/>
+     </text:list-level-style-bullet>
+     <text:list-level-style-bullet text:level="10" text:bullet-char="●">
+      <style:list-level-properties text:space-before="5.4cm" text:min-label-width="0.6cm"/>
+      <style:text-properties fo:font-family="StarSymbol" style:use-window-font-color="true" fo:font-size="45%"/>
+     </text:list-level-style-bullet>
+    </text:list-style>
+   </style:graphic-properties>
+   <style:paragraph-properties fo:margin-left="0cm" fo:margin-right="0cm" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="100%" fo:text-indent="0cm"/>
+   <style:text-properties style:use-window-font-color="true" style:text-outline="false" style:text-line-through-style="none" fo:font-family="Arial" style:font-family-generic="roman" style:font-pitch="variable" fo:font-size="12pt" fo:font-style="normal" fo:text-shadow="none" style:text-underline-style="none" fo:font-weight="normal" style:letter-kerning="true" style:font-family-asian="&apos;DejaVu Sans&apos;" style:font-family-generic-asian="system" style:font-pitch-asian="variable" style:font-size-asian="18pt" style:font-style-asian="normal" style:font-weight-asian="normal" style:font-family-complex="&apos;DejaVu Sans&apos;" style:font-family-generic-complex="system" style:font-pitch-complex="variable" style:font-size-complex="18pt" style:font-style-complex="normal" style:font-weight-complex="normal" style:text-emphasize="none" style:font-relief="none" style:text-overline-style="none" style:text-overline-color="font-color"/>
+  </style:style>
+  <style:style style:name="objectwitharrow" style:family="graphic" style:parent-style-name="standard">
+   <style:graphic-properties draw:stroke="solid" svg:stroke-width="0.15cm" svg:stroke-color="#000000" draw:marker-start="Arrow" draw:marker-start-width="0.7cm" draw:marker-start-center="true" draw:marker-end-width="0.3cm"/>
+  </style:style>
+  <style:style style:name="objectwithshadow" style:family="graphic" style:parent-style-name="standard">
+   <style:graphic-properties draw:shadow="visible" draw:shadow-offset-x="0.3cm" draw:shadow-offset-y="0.3cm" draw:shadow-color="#808080"/>
+  </style:style>
+  <style:style style:name="objectwithoutfill" style:family="graphic" style:parent-style-name="standard">
+   <style:graphic-properties draw:fill="none"/>
+  </style:style>
+  <style:style style:name="text" style:family="graphic" style:parent-style-name="standard">
+   <style:graphic-properties draw:stroke="none" draw:fill="none"/>
+  </style:style>
+  <style:style style:name="textbody" style:family="graphic" style:parent-style-name="standard">
+   <style:graphic-properties draw:stroke="none" draw:fill="none"/>
+   <style:text-properties fo:font-size="16pt"/>
+  </style:style>
+  <style:style style:name="textbodyjustfied" style:family="graphic" style:parent-style-name="standard">
+   <style:graphic-properties draw:stroke="none" draw:fill="none"/>
+   <style:paragraph-properties fo:text-align="justify"/>
+  </style:style>
+  <style:style style:name="textbodyindent" style:family="graphic" style:parent-style-name="standard">
+   <style:graphic-properties draw:stroke="none" draw:fill="none"/>
+   <style:paragraph-properties fo:margin-left="0cm" fo:margin-right="0cm" fo:text-indent="0.6cm"/>
+  </style:style>
+  <style:style style:name="title" style:family="graphic" style:parent-style-name="standard">
+   <style:graphic-properties draw:stroke="none" draw:fill="none"/>
+   <style:text-properties fo:font-size="44pt"/>
+  </style:style>
+  <style:style style:name="title1" style:family="graphic" style:parent-style-name="standard">
+   <style:graphic-properties draw:stroke="none" draw:fill="solid" draw:fill-color="#008080" draw:shadow="visible" draw:shadow-offset-x="0.2cm" draw:shadow-offset-y="0.2cm" draw:shadow-color="#808080"/>
+   <style:paragraph-properties fo:text-align="center"/>
+   <style:text-properties fo:font-size="24pt"/>
+  </style:style>
+  <style:style style:name="title2" style:family="graphic" style:parent-style-name="standard">
+   <style:graphic-properties svg:stroke-width="0.05cm" draw:fill-color="#ffcc99" draw:shadow="visible" draw:shadow-offset-x="0.2cm" draw:shadow-offset-y="0.2cm" draw:shadow-color="#808080"/>
+   <style:paragraph-properties fo:margin-left="0cm" fo:margin-right="0.2cm" fo:margin-top="0.1cm" fo:margin-bottom="0.1cm" fo:text-align="center" fo:text-indent="0cm"/>
+   <style:text-properties fo:font-size="36pt"/>
+  </style:style>
+  <style:style style:name="headline" style:family="graphic" style:parent-style-name="standard">
+   <style:graphic-properties draw:stroke="none" draw:fill="none"/>
+   <style:paragraph-properties fo:margin-top="0.42cm" fo:margin-bottom="0.21cm"/>
+   <style:text-properties fo:font-size="24pt"/>
+  </style:style>
+  <style:style style:name="headline1" style:family="graphic" style:parent-style-name="standard">
+   <style:graphic-properties draw:stroke="none" draw:fill="none"/>
+   <style:paragraph-properties fo:margin-top="0.42cm" fo:margin-bottom="0.21cm"/>
+   <style:text-properties fo:font-size="18pt" fo:font-weight="bold"/>
+  </style:style>
+  <style:style style:name="headline2" style:family="graphic" style:parent-style-name="standard">
+   <style:graphic-properties draw:stroke="none" draw:fill="none"/>
+   <style:paragraph-properties fo:margin-top="0.42cm" fo:margin-bottom="0.21cm"/>
+   <style:text-properties fo:font-size="14pt" fo:font-style="italic" fo:font-weight="bold"/>
+  </style:style>
+  <style:style style:name="measure" style:family="graphic" style:parent-style-name="standard">
+   <style:graphic-properties draw:stroke="solid" draw:marker-start="Arrow" draw:marker-start-width="0.2cm" draw:marker-end="Arrow" draw:marker-end-width="0.2cm" draw:fill="none" draw:show-unit="true"/>
+   <style:text-properties fo:font-size="12pt"/>
+  </style:style>
+  <style:style style:name="default" style:family="table-cell">
+   <style:graphic-properties draw:fill="solid" draw:fill-color="#ccccff" draw:textarea-horizontal-align="left" draw:textarea-vertical-align="top" fo:padding-top="0.13cm" fo:padding-bottom="0.13cm" fo:padding-left="0.25cm" fo:padding-right="0.25cm"/>
+   <style:paragraph-properties fo:margin-left="0cm" fo:margin-right="0cm" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="100%" fo:text-indent="0cm"/>
+   <style:text-properties style:use-window-font-color="true" fo:font-family="&apos;Liberation Sans&apos;" style:font-family-generic="roman" style:font-pitch="variable" fo:font-size="18pt" style:letter-kerning="true" style:font-family-asian="&apos;DejaVu Sans&apos;" style:font-family-generic-asian="system" style:font-pitch-asian="variable" style:font-size-asian="18pt" style:font-family-complex="&apos;Lohit Hindi&apos;" style:font-family-generic-complex="system" style:font-pitch-complex="variable" style:font-size-complex="18pt"/>
+  </style:style>
+  <style:style style:name="gray1" style:family="table-cell" style:parent-style-name="default">
+   <style:graphic-properties draw:fill="solid" draw:fill-color="#e6e6e6"/>
+  </style:style>
+  <style:style style:name="gray2" style:family="table-cell" style:parent-style-name="default">
+   <style:graphic-properties draw:fill="solid" draw:fill-color="#cccccc"/>
+  </style:style>
+  <style:style style:name="gray3" style:family="table-cell" style:parent-style-name="default">
+   <style:graphic-properties draw:fill="solid" draw:fill-color="#b3b3b3"/>
+  </style:style>
+  <style:style style:name="bw1" style:family="table-cell" style:parent-style-name="default">
+   <style:graphic-properties draw:fill="solid" draw:fill-color="#ffffff"/>
+  </style:style>
+  <style:style style:name="bw2" style:family="table-cell" style:parent-style-name="default">
+   <style:graphic-properties draw:fill="solid" draw:fill-color="#e6e6e6"/>
+  </style:style>
+  <style:style style:name="bw3" style:family="table-cell" style:parent-style-name="default">
+   <style:graphic-properties draw:fill="solid" draw:fill-color="#000000"/>
+  </style:style>
+  <style:style style:name="orange1" style:family="table-cell" style:parent-style-name="default">
+   <style:graphic-properties draw:fill="solid" draw:fill-color="#ffcc99"/>
+  </style:style>
+  <style:style style:name="orange2" style:family="table-cell" style:parent-style-name="default">
+   <style:graphic-properties draw:fill="solid" draw:fill-color="#ff9966"/>
+  </style:style>
+  <style:style style:name="orange3" style:family="table-cell" style:parent-style-name="default">
+   <style:graphic-properties draw:fill="solid" draw:fill-color="#ff6633"/>
+  </style:style>
+  <style:style style:name="turquise1" style:family="table-cell" style:parent-style-name="default">
+   <style:graphic-properties draw:fill="solid" draw:fill-color="#47b8b8"/>
+  </style:style>
+  <style:style style:name="turquise2" style:family="table-cell" style:parent-style-name="default">
+   <style:graphic-properties draw:fill="solid" draw:fill-color="#33a3a3"/>
+  </style:style>
+  <style:style style:name="turquise3" style:family="table-cell" style:parent-style-name="default">
+   <style:graphic-properties draw:fill="solid" draw:fill-color="#198a8a"/>
+  </style:style>
+  <style:style style:name="blue1" style:family="table-cell" style:parent-style-name="default">
+   <style:graphic-properties draw:fill="solid" draw:fill-color="#99ccff"/>
+  </style:style>
+  <style:style style:name="blue2" style:family="table-cell" style:parent-style-name="default">
+   <style:graphic-properties draw:fill="solid" draw:fill-color="#0099ff"/>
+  </style:style>
+  <style:style style:name="blue3" style:family="table-cell" style:parent-style-name="default">
+   <style:graphic-properties draw:fill="solid" draw:fill-color="#0066cc"/>
+  </style:style>
+  <style:style style:name="sun1" style:family="table-cell" style:parent-style-name="default">
+   <style:graphic-properties draw:fill="solid" draw:fill-color="#e6e6ff"/>
+  </style:style>
+  <style:style style:name="sun2" style:family="table-cell" style:parent-style-name="default">
+   <style:graphic-properties draw:fill="solid" draw:fill-color="#ccccff"/>
+  </style:style>
+  <style:style style:name="sun3" style:family="table-cell" style:parent-style-name="default">
+   <style:graphic-properties draw:fill="solid" draw:fill-color="#9999ff"/>
+  </style:style>
+  <style:style style:name="earth1" style:family="table-cell" style:parent-style-name="default">
+   <style:graphic-properties draw:fill="solid" draw:fill-color="#ffffcc"/>
+  </style:style>
+  <style:style style:name="earth2" style:family="table-cell" style:parent-style-name="default">
+   <style:graphic-properties draw:fill="solid" draw:fill-color="#ffcc99"/>
+  </style:style>
+  <style:style style:name="earth3" style:family="table-cell" style:parent-style-name="default">
+   <style:graphic-properties draw:fill="solid" draw:fill-color="#cc6633"/>
+  </style:style>
+  <style:style style:name="green1" style:family="table-cell" style:parent-style-name="default">
+   <style:graphic-properties draw:fill="solid" draw:fill-color="#ffffcc"/>
+  </style:style>
+  <style:style style:name="green2" style:family="table-cell" style:parent-style-name="default">
+   <style:graphic-properties draw:fill="solid" draw:fill-color="#94bd5e"/>
+  </style:style>
+  <style:style style:name="green3" style:family="table-cell" style:parent-style-name="default">
+   <style:graphic-properties draw:fill="solid" draw:fill-color="#5c8526"/>
+  </style:style>
+  <style:style style:name="seetang1" style:family="table-cell" style:parent-style-name="default">
+   <style:graphic-properties draw:fill="solid" draw:fill-color="#ccffff"/>
+  </style:style>
+  <style:style style:name="seetang2" style:family="table-cell" style:parent-style-name="default">
+   <style:graphic-properties draw:fill="solid" draw:fill-color="#47b8b8"/>
+  </style:style>
+  <style:style style:name="seetang3" style:family="table-cell" style:parent-style-name="default">
+   <style:graphic-properties draw:fill="solid" draw:fill-color="#33a3a3"/>
+  </style:style>
+  <style:style style:name="lightblue1" style:family="table-cell" style:parent-style-name="default">
+   <style:graphic-properties draw:fill="solid" draw:fill-color="#ffffff"/>
+  </style:style>
+  <style:style style:name="lightblue2" style:family="table-cell" style:parent-style-name="default">
+   <style:graphic-properties draw:fill="solid" draw:fill-color="#e6e6ff"/>
+  </style:style>
+  <style:style style:name="lightblue3" style:family="table-cell" style:parent-style-name="default">
+   <style:graphic-properties draw:fill="solid" draw:fill-color="#9999cc"/>
+  </style:style>
+  <style:style style:name="yellow1" style:family="table-cell" style:parent-style-name="default">
+   <style:graphic-properties draw:fill="solid" draw:fill-color="#ffffcc"/>
+  </style:style>
+  <style:style style:name="yellow2" style:family="table-cell" style:parent-style-name="default">
+   <style:graphic-properties draw:fill="solid" draw:fill-color="#ffff99"/>
+  </style:style>
+  <style:style style:name="yellow3" style:family="table-cell" style:parent-style-name="default">
+   <style:graphic-properties draw:fill="solid" draw:fill-color="#ffcc99"/>
+  </style:style>
+ </office:styles>
+ <office:automatic-styles>
+  <style:page-layout style:name="PM0">
+   <style:page-layout-properties fo:margin-top="1cm" fo:margin-bottom="1cm" fo:margin-left="1cm" fo:margin-right="1cm" fo:page-width="21.59cm" fo:page-height="27.94cm" style:print-orientation="portrait"/>
+  </style:page-layout>
+  <style:style style:name="dp1" style:family="drawing-page">
+   <style:drawing-page-properties draw:background-size="border" draw:fill="none"/>
+  </style:style>
+  <style:style style:name="dp2" style:family="drawing-page"/>
+  <style:style style:name="gr1" style:family="graphic" style:parent-style-name="standard">
+   <style:graphic-properties draw:textarea-horizontal-align="justify" draw:textarea-vertical-align="middle" draw:auto-grow-height="false"/>
+  </style:style>
+  <style:style style:name="gr2" style:family="graphic" style:parent-style-name="standard">
+   <style:graphic-properties draw:marker-end="Arrow" draw:marker-end-width="0.3cm" draw:textarea-horizontal-align="center" draw:textarea-vertical-align="bottom"/>
+  </style:style>
+  <style:style style:name="gr3" style:family="graphic" style:parent-style-name="standard">
+   <style:graphic-properties draw:textarea-horizontal-align="justify" draw:textarea-vertical-align="middle" draw:auto-grow-height="false" fo:wrap-option="wrap"/>
+  </style:style>
+  <style:style style:name="gr4" style:family="graphic" style:parent-style-name="standard">
+   <style:graphic-properties draw:marker-end="Arrow" draw:marker-end-width="0.3cm" draw:textarea-horizontal-align="left" draw:textarea-vertical-align="middle"/>
+  </style:style>
+  <style:style style:name="gr5" style:family="graphic" style:parent-style-name="standard">
+   <style:graphic-properties draw:marker-end="Arrow" draw:marker-end-width="0.3cm" draw:textarea-horizontal-align="center" draw:textarea-vertical-align="top"/>
+  </style:style>
+  <style:style style:name="gr6" style:family="graphic" style:parent-style-name="standard">
+   <style:graphic-properties draw:marker-end="Arrow" draw:marker-end-width="0.3cm" draw:textarea-horizontal-align="center" draw:textarea-vertical-align="middle"/>
+  </style:style>
+  <style:style style:name="gr7" style:family="graphic" style:parent-style-name="standard">
+   <style:graphic-properties draw:marker-end="Arrow" draw:marker-end-width="0.3cm" draw:textarea-horizontal-align="left" draw:textarea-vertical-align="bottom"/>
+  </style:style>
+  <style:style style:name="gr8" style:family="graphic" style:parent-style-name="standard">
+   <style:graphic-properties draw:marker-end="Arrow" draw:marker-end-width="0.3cm" draw:textarea-horizontal-align="center" draw:textarea-vertical-align="middle"/>
+  </style:style>
+  <style:style style:name="gr9" style:family="graphic" style:parent-style-name="standard">
+   <style:graphic-properties draw:stroke="none" svg:stroke-color="#000000" draw:fill="none" draw:fill-color="#ffffff" draw:textarea-horizontal-align="left" draw:auto-grow-height="true" draw:auto-grow-width="true" fo:min-height="0cm" fo:min-width="0cm"/>
+  </style:style>
+  <style:style style:name="gr10" style:family="graphic" style:parent-style-name="standard">
+   <style:graphic-properties draw:marker-end="Arrow" draw:marker-end-width="0.3cm" draw:textarea-horizontal-align="left" draw:textarea-vertical-align="top"/>
+  </style:style>
+  <style:style style:name="gr11" style:family="graphic" style:parent-style-name="standard">
+   <style:graphic-properties draw:marker-end="Arrow" draw:marker-end-width="0.3cm" draw:textarea-vertical-align="middle"/>
+  </style:style>
+  <style:style style:name="gr12" style:family="graphic" style:parent-style-name="standard">
+   <style:graphic-properties draw:marker-end="Arrow" draw:marker-end-width="0.3cm" draw:textarea-horizontal-align="right" draw:textarea-vertical-align="top"/>
+  </style:style>
+  <style:style style:name="gr13" style:family="graphic" style:parent-style-name="standard">
+   <style:graphic-properties draw:marker-end="Arrow" draw:marker-end-width="0.3cm" draw:textarea-vertical-align="middle"/>
+  </style:style>
+  <style:style style:name="gr14" style:family="graphic" style:parent-style-name="standard">
+   <style:graphic-properties draw:marker-end="Arrow" draw:marker-end-width="0.3cm" draw:textarea-horizontal-align="right" draw:textarea-vertical-align="middle"/>
+  </style:style>
+  <style:style style:name="P1" style:family="paragraph">
+   <style:paragraph-properties fo:text-align="center"/>
+  </style:style>
+  <style:style style:name="P2" style:family="paragraph">
+   <style:paragraph-properties fo:text-align="center"/>
+   <style:text-properties fo:font-size="12pt" style:font-size-asian="12pt" style:font-size-complex="12pt"/>
+  </style:style>
+  <style:style style:name="P3" style:family="paragraph">
+   <style:paragraph-properties fo:text-align="center"/>
+   <style:text-properties fo:font-size="14pt" style:font-size-asian="14pt" style:font-size-complex="14pt"/>
+  </style:style>
+  <style:style style:name="P4" style:family="paragraph">
+   <style:paragraph-properties fo:text-align="center"/>
+   <style:text-properties fo:font-size="12pt" style:font-size-asian="18pt" style:font-size-complex="18pt"/>
+  </style:style>
+  <style:style style:name="P5" style:family="paragraph">
+   <style:paragraph-properties fo:text-align="center"/>
+   <style:text-properties fo:font-style="italic" style:font-style-asian="italic" style:font-style-complex="italic"/>
+  </style:style>
+  <style:style style:name="T1" style:family="text">
+   <style:text-properties fo:font-size="12pt" style:font-size-asian="12pt" style:font-size-complex="12pt"/>
+  </style:style>
+  <style:style style:name="T2" style:family="text">
+   <style:text-properties fo:font-size="10.5pt" style:font-size-asian="10.5pt" style:font-size-complex="10.5pt"/>
+  </style:style>
+  <style:style style:name="T3" style:family="text">
+   <style:text-properties fo:font-size="12pt" style:font-size-asian="18pt" style:font-size-complex="18pt"/>
+  </style:style>
+  <style:style style:name="T4" style:family="text">
+   <style:text-properties fo:font-size="10.5pt" style:font-size-asian="15pt" style:font-size-complex="15pt"/>
+  </style:style>
+  <style:style style:name="T5" style:family="text">
+   <style:text-properties fo:font-size="10pt" style:font-size-asian="14pt" style:font-size-complex="14pt"/>
+  </style:style>
+  <style:style style:name="T6" style:family="text">
+   <style:text-properties fo:font-size="9pt" style:font-size-asian="13pt" style:font-size-complex="13pt"/>
+  </style:style>
+  <style:style style:name="T7" style:family="text">
+   <style:text-properties fo:font-style="italic" style:font-style-asian="italic" style:font-style-complex="italic"/>
+  </style:style>
+  <text:list-style style:name="L1">
+   <text:list-level-style-bullet text:level="1" text:bullet-char="●">
+    <style:list-level-properties/>
+    <style:text-properties fo:font-family="StarSymbol" style:use-window-font-color="true" fo:font-size="45%"/>
+   </text:list-level-style-bullet>
+   <text:list-level-style-bullet text:level="2" text:bullet-char="●">
+    <style:list-level-properties text:space-before="0.6cm" text:min-label-width="0.6cm"/>
+    <style:text-properties fo:font-family="StarSymbol" style:use-window-font-color="true" fo:font-size="45%"/>
+   </text:list-level-style-bullet>
+   <text:list-level-style-bullet text:level="3" text:bullet-char="●">
+    <style:list-level-properties text:space-before="1.2cm" text:min-label-width="0.6cm"/>
+    <style:text-properties fo:font-family="StarSymbol" style:use-window-font-color="true" fo:font-size="45%"/>
+   </text:list-level-style-bullet>
+   <text:list-level-style-bullet text:level="4" text:bullet-char="●">
+    <style:list-level-properties text:space-before="1.8cm" text:min-label-width="0.6cm"/>
+    <style:text-properties fo:font-family="StarSymbol" style:use-window-font-color="true" fo:font-size="45%"/>
+   </text:list-level-style-bullet>
+   <text:list-level-style-bullet text:level="5" text:bullet-char="●">
+    <style:list-level-properties text:space-before="2.4cm" text:min-label-width="0.6cm"/>
+    <style:text-properties fo:font-family="StarSymbol" style:use-window-font-color="true" fo:font-size="45%"/>
+   </text:list-level-style-bullet>
+   <text:list-level-style-bullet text:level="6" text:bullet-char="●">
+    <style:list-level-properties text:space-before="3cm" text:min-label-width="0.6cm"/>
+    <style:text-properties fo:font-family="StarSymbol" style:use-window-font-color="true" fo:font-size="45%"/>
+   </text:list-level-style-bullet>
+   <text:list-level-style-bullet text:level="7" text:bullet-char="●">
+    <style:list-level-properties text:space-before="3.6cm" text:min-label-width="0.6cm"/>
+    <style:text-properties fo:font-family="StarSymbol" style:use-window-font-color="true" fo:font-size="45%"/>
+   </text:list-level-style-bullet>
+   <text:list-level-style-bullet text:level="8" text:bullet-char="●">
+    <style:list-level-properties text:space-before="4.2cm" text:min-label-width="0.6cm"/>
+    <style:text-properties fo:font-family="StarSymbol" style:use-window-font-color="true" fo:font-size="45%"/>
+   </text:list-level-style-bullet>
+   <text:list-level-style-bullet text:level="9" text:bullet-char="●">
+    <style:list-level-properties text:space-before="4.8cm" text:min-label-width="0.6cm"/>
+    <style:text-properties fo:font-family="StarSymbol" style:use-window-font-color="true" fo:font-size="45%"/>
+   </text:list-level-style-bullet>
+   <text:list-level-style-bullet text:level="10" text:bullet-char="●">
+    <style:list-level-properties text:space-before="5.4cm" text:min-label-width="0.6cm"/>
+    <style:text-properties fo:font-family="StarSymbol" style:use-window-font-color="true" fo:font-size="45%"/>
+   </text:list-level-style-bullet>
+  </text:list-style>
+ </office:automatic-styles>
+ <office:master-styles>
+  <draw:layer-set>
+   <draw:layer draw:name="layout"/>
+   <draw:layer draw:name="background"/>
+   <draw:layer draw:name="backgroundobjects"/>
+   <draw:layer draw:name="controls"/>
+   <draw:layer draw:name="measurelines"/>
+  </draw:layer-set>
+  <style:master-page style:name="Default" style:page-layout-name="PM0" draw:style-name="dp1"/>
+ </office:master-styles>
+ <office:body>
+  <office:drawing>
+   <draw:page draw:name="page1" draw:style-name="dp2" draw:master-page-name="Default">
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P2" xml:id="id4" draw:id="id4" draw:layer="layout" svg:width="4.675cm" svg:height="0.924cm" svg:x="11.935cm" svg:y="2.08cm">
+     <text:p text:style-name="P1"><text:span text:style-name="T1">Go to P3 or Older page</text:span></text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:glue-points="10800 0 0 10800 10800 21600 21600 10800" draw:type="flowchart-process" draw:enhanced-path="M 0 0 L 21600 0 21600 21600 0 21600 0 0 Z N"/>
+    </draw:custom-shape>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P2" xml:id="id5" draw:id="id5" draw:layer="layout" svg:width="4.851cm" svg:height="1.599cm" svg:x="4.851cm" svg:y="5.292cm">
+     <text:p text:style-name="P1"><text:span text:style-name="T1">Plug in network cable &amp; </text:span></text:p>
+     <text:p text:style-name="P1"><text:span text:style-name="T1">power up machine</text:span></text:p>
+     <text:p text:style-name="P1"><text:span text:style-name="T1">with PXE CD</text:span></text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:glue-points="10800 0 0 10800 10800 21600 21600 10800" draw:type="flowchart-process" draw:enhanced-path="M 0 0 L 21600 0 21600 21600 0 21600 0 0 Z N"/>
+    </draw:custom-shape>
+    <draw:connector draw:style-name="gr2" draw:text-style-name="P2" draw:layer="layout" svg:x1="5.594cm" svg:y1="9.276cm" svg:x2="3.921cm" svg:y2="9.036cm" draw:start-shape="id1" draw:start-glue-point="5" draw:end-shape="id2" draw:end-glue-point="1" svg:d="m5594 9276h-837v-240h-836" svg:viewBox="0 0 1674 241">
+     <text:p text:style-name="P1"><text:span text:style-name="T1">Yes</text:span></text:p>
+    </draw:connector>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P2" xml:id="id1" draw:id="id1" draw:layer="layout" svg:width="3.41cm" svg:height="2.81cm" svg:x="5.594cm" svg:y="7.871cm">
+     <text:p text:style-name="P1"><text:span text:style-name="T1"/></text:p>
+     <text:p text:style-name="P1"><text:span text:style-name="T1">Does machine</text:span></text:p>
+     <text:p text:style-name="P1"><text:span text:style-name="T1">POST?</text:span></text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:glue-points="10800 0 0 10800 10800 21600 21600 10800" draw:text-areas="5400 5400 16200 16200" draw:type="diamond" draw:enhanced-path="M 10800 0 L 21600 10800 10800 21600 0 10800 10800 0 Z N"/>
+    </draw:custom-shape>
+    <draw:custom-shape draw:style-name="gr3" draw:text-style-name="P2" xml:id="id8" draw:id="id8" draw:layer="layout" svg:width="4.445cm" svg:height="3.81cm" svg:x="5.054cm" svg:y="16.646cm">
+     <text:p text:style-name="P1"><text:span text:style-name="T1">Does machine have add-in video card?</text:span></text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:glue-points="10800 0 0 10800 10800 21600 21600 10800" draw:text-areas="5400 5400 16200 16200" draw:type="diamond" draw:enhanced-path="M 10800 0 L 21600 10800 10800 21600 0 10800 10800 0 Z N"/>
+    </draw:custom-shape>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P3" xml:id="id3" draw:id="id3" draw:layer="layout" svg:width="3.175cm" svg:height="3.175cm" svg:x="5.7cm" svg:y="0.956cm">
+     <text:p text:style-name="P1"><text:span text:style-name="T2">Is machine</text:span></text:p>
+     <text:p text:style-name="P1"><text:span text:style-name="T2">P4 or faster</text:span></text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:glue-points="10800 0 0 10800 10800 21600 21600 10800" draw:text-areas="5400 5400 16200 16200" draw:type="flowchart-decision" draw:enhanced-path="M 0 10800 L 10800 0 21600 10800 10800 21600 0 10800 Z N"/>
+    </draw:custom-shape>
+    <draw:connector draw:style-name="gr4" draw:text-style-name="P2" draw:layer="layout" svg:x1="8.875cm" svg:y1="2.544cm" svg:x2="11.935cm" svg:y2="2.542cm" draw:start-shape="id3" draw:start-glue-point="7" draw:end-shape="id4" draw:end-glue-point="5" svg:d="m8875 2544h1530v-2h1530" svg:viewBox="0 0 3061 3">
+     <text:p text:style-name="P1"><text:span text:style-name="T1">No</text:span></text:p>
+    </draw:connector>
+    <draw:connector draw:style-name="gr5" draw:text-style-name="P2" draw:layer="layout" svg:x1="7.288cm" svg:y1="4.131cm" svg:x2="7.276cm" svg:y2="5.292cm" draw:start-shape="id3" draw:start-glue-point="6" draw:end-shape="id5" draw:end-glue-point="4" svg:d="m7288 4131v580h-12v581" svg:viewBox="0 0 13 1162">
+     <text:p text:style-name="P1"><text:span text:style-name="T1">Yes or Unclear</text:span></text:p>
+    </draw:connector>
+    <draw:connector draw:style-name="gr6" draw:text-style-name="P1" draw:layer="layout" svg:x1="9.702cm" svg:y1="6.091cm" svg:x2="9.702cm" svg:y2="6.091cm" draw:start-shape="id5" draw:start-glue-point="1" draw:end-shape="id5" draw:end-glue-point="1" svg:d="m9702 6091" svg:viewBox="0 0 1 1">
+     <text:p/>
+    </draw:connector>
+    <draw:connector draw:style-name="gr6" draw:text-style-name="P1" draw:layer="layout" svg:x1="7.276cm" svg:y1="6.891cm" svg:x2="7.299cm" svg:y2="7.871cm" draw:start-shape="id5" draw:start-glue-point="6" draw:end-shape="id1" draw:end-glue-point="4" svg:d="m7276 6891v490h23v490" svg:viewBox="0 0 24 981">
+     <text:p/>
+    </draw:connector>
+    <draw:connector draw:style-name="gr7" draw:text-style-name="P2" draw:layer="layout" draw:line-skew="-0.075cm" svg:x1="9.004cm" svg:y1="9.276cm" svg:x2="11.935cm" svg:y2="2.542cm" draw:start-shape="id1" draw:start-glue-point="7" draw:end-shape="id4" svg:d="m9004 9276h1391v-6734h1540" svg:viewBox="0 0 2932 6735">
+     <text:p text:style-name="P1"><text:span text:style-name="T1">No</text:span></text:p>
+    </draw:connector>
+    <draw:connector draw:style-name="gr8" draw:text-style-name="P1" draw:layer="layout" svg:x1="2.523cm" svg:y1="13.583cm" svg:x2="5.669cm" svg:y2="14.377cm" draw:start-shape="id6" draw:start-glue-point="6" draw:end-shape="id7" draw:end-glue-point="3" svg:d="m2523 13583v794h3146" svg:viewBox="0 0 3147 795">
+     <text:p text:style-name="P1">Yes</text:p>
+    </draw:connector>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P4" xml:id="id9" draw:id="id9" draw:layer="layout" svg:width="4.021cm" svg:height="3.386cm" svg:x="5.292cm" svg:y="21.683cm">
+     <text:p text:style-name="P1"><text:span text:style-name="T3"/></text:p>
+     <text:p text:style-name="P1"><text:span text:style-name="T3">Does machine</text:span></text:p>
+     <text:p text:style-name="P1"><text:span text:style-name="T3">have onboard</text:span></text:p>
+     <text:p text:style-name="P1"><text:span text:style-name="T3">video?</text:span></text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:glue-points="10800 0 0 10800 10800 21600 21600 10800" draw:text-areas="5400 5400 16200 16200" draw:type="diamond" draw:enhanced-path="M 10800 0 L 21600 10800 10800 21600 0 10800 10800 0 Z N"/>
+    </draw:custom-shape>
+    <draw:connector draw:style-name="gr8" draw:text-style-name="P2" draw:layer="layout" svg:x1="7.277cm" svg:y1="20.456cm" svg:x2="7.303cm" svg:y2="21.683cm" draw:start-shape="id8" draw:start-glue-point="6" draw:end-shape="id9" draw:end-glue-point="4" svg:d="m7277 20456v614h26v613" svg:viewBox="0 0 27 1228">
+     <text:p text:style-name="P1"><text:span text:style-name="T1">Yes</text:span></text:p>
+    </draw:connector>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id10" draw:id="id10" draw:layer="layout" svg:width="2.81cm" svg:height="2.611cm" svg:x="1cm" svg:y="22.146cm">
+     <text:p text:style-name="P1">Leave video</text:p>
+     <text:p text:style-name="P1">Card in</text:p>
+     <text:p text:style-name="P1">machine.</text:p>
+     <text:p text:style-name="P1">Go on to </text:p>
+     <text:p text:style-name="P1">next step.</text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:type="rectangle" draw:enhanced-path="M 0 0 L 21600 0 21600 21600 0 21600 0 0 Z N"/>
+    </draw:custom-shape>
+    <draw:connector draw:style-name="gr8" draw:text-style-name="P1" draw:layer="layout" svg:x1="5.292cm" svg:y1="23.376cm" svg:x2="3.81cm" svg:y2="23.451cm" draw:start-shape="id9" draw:start-glue-point="5" draw:end-shape="id10" draw:end-glue-point="1" svg:d="m5292 23376h-741v75h-741" svg:viewBox="0 0 1483 76">
+     <text:p text:style-name="P1">No</text:p>
+    </draw:connector>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id11" draw:id="id11" draw:layer="layout" svg:width="4.233cm" svg:height="2.469cm" svg:x="11.938cm" svg:y="13.719cm">
+     <text:p text:style-name="P1">Turn power off</text:p>
+     <text:p text:style-name="P1">Remove video card</text:p>
+     <text:p text:style-name="P1">Boot system using </text:p>
+     <text:p text:style-name="P1">Onboard video</text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:type="rectangle" draw:enhanced-path="M 0 0 L 21600 0 21600 21600 0 21600 0 0 Z N"/>
+    </draw:custom-shape>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id12" draw:id="id12" draw:layer="layout" svg:width="4.057cm" svg:height="3.775cm" svg:x="12.007cm" svg:y="17.071cm">
+     <text:p text:style-name="P1">Does onboard</text:p>
+     <text:p text:style-name="P1">Video work?</text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:glue-points="10800 0 0 10800 10800 21600 21600 10800" draw:text-areas="5400 5400 16200 16200" draw:type="diamond" draw:enhanced-path="M 10800 0 L 21600 10800 10800 21600 0 10800 10800 0 Z N"/>
+    </draw:custom-shape>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id13" draw:id="id13" draw:layer="layout" svg:width="3.034cm" svg:height="1.024cm" svg:x="12.502cm" svg:y="22.184cm">
+     <text:p text:style-name="P1">Leave video </text:p>
+     <text:p text:style-name="P1">card out</text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:type="rectangle" draw:enhanced-path="M 0 0 L 21600 0 21600 21600 0 21600 0 0 Z N"/>
+    </draw:custom-shape>
+    <draw:connector draw:style-name="gr7" draw:text-style-name="P1" draw:layer="layout" draw:line-skew="0cm -0.148cm" svg:x1="7.303cm" svg:y1="25.069cm" svg:x2="14.054cm" svg:y2="13.719cm" draw:start-shape="id9" draw:start-glue-point="6" draw:end-shape="id11" draw:end-glue-point="0" svg:d="m7303 25069v502h3174v-12354h3577v502" svg:viewBox="0 0 6752 12355">
+     <text:p text:style-name="P1">Yes</text:p>
+    </draw:connector>
+    <draw:connector draw:style-name="gr6" draw:text-style-name="P1" draw:layer="layout" svg:x1="14.054cm" svg:y1="16.188cm" svg:x2="14.036cm" svg:y2="17.071cm" draw:start-shape="id11" draw:start-glue-point="2" draw:end-shape="id12" draw:end-glue-point="4" svg:d="m14054 16188v441h-18v442" svg:viewBox="0 0 19 884">
+     <text:p/>
+    </draw:connector>
+    <draw:connector draw:style-name="gr8" draw:text-style-name="P1" draw:layer="layout" draw:line-skew="-0.14cm" svg:x1="14.036cm" svg:y1="20.846cm" svg:x2="14.019cm" svg:y2="22.184cm" draw:start-shape="id12" draw:start-glue-point="6" draw:end-shape="id13" draw:end-glue-point="0" svg:d="m14036 20846v529h-17v809" svg:viewBox="0 0 18 1339">
+     <text:p text:style-name="P1">Yes</text:p>
+    </draw:connector>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id14" draw:id="id14" draw:layer="layout" svg:width="2.893cm" svg:height="4.791cm" svg:x="17.697cm" svg:y="17.357cm">
+     <text:p text:style-name="P1">Turn power off</text:p>
+     <text:p text:style-name="P1">Put video</text:p>
+     <text:p text:style-name="P1">card back in</text:p>
+     <text:p text:style-name="P1">Cover onboard</text:p>
+     <text:p text:style-name="P1">video port</text:p>
+     <text:p text:style-name="P1">w/duct tape</text:p>
+     <text:p text:style-name="P1">label &apos;Bad&apos;</text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:type="rectangle" draw:enhanced-path="M 0 0 L 21600 0 21600 21600 0 21600 0 0 Z N"/>
+    </draw:custom-shape>
+    <draw:connector draw:style-name="gr4" draw:text-style-name="P1" draw:layer="layout" svg:x1="16.064cm" svg:y1="18.958cm" svg:x2="17.697cm" svg:y2="19.752cm" draw:start-shape="id12" draw:start-glue-point="7" draw:end-shape="id14" draw:end-glue-point="3" svg:d="m16064 18958h816v794h817" svg:viewBox="0 0 1634 795">
+     <text:p text:style-name="P1">No</text:p>
+    </draw:connector>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id15" draw:id="id15" draw:layer="layout" svg:width="2.999cm" svg:height="1.341cm" svg:x="12.496cm" svg:y="25.477cm">
+     <text:p text:style-name="P1">Proceed to</text:p>
+     <text:p text:style-name="P1">Next page</text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:type="rectangle" draw:enhanced-path="M 0 0 L 21600 0 21600 21600 0 21600 0 0 Z N"/>
+    </draw:custom-shape>
+    <draw:connector draw:style-name="gr6" draw:text-style-name="P1" draw:layer="layout" svg:x1="14.019cm" svg:y1="23.208cm" svg:x2="13.995cm" svg:y2="25.477cm" draw:start-shape="id13" draw:start-glue-point="2" draw:end-shape="id15" draw:end-glue-point="0" svg:d="m14019 23208v1134h-24v1135" svg:viewBox="0 0 25 2270">
+     <text:p/>
+    </draw:connector>
+    <draw:connector draw:style-name="gr6" draw:text-style-name="P1" draw:layer="layout" svg:x1="19.143cm" svg:y1="22.148cm" svg:x2="15.495cm" svg:y2="26.147cm" draw:start-shape="id14" draw:start-glue-point="2" draw:end-shape="id15" draw:end-glue-point="1" svg:d="m19143 22148v3999h-3648" svg:viewBox="0 0 3649 4000">
+     <text:p/>
+    </draw:connector>
+    <draw:frame draw:style-name="gr9" draw:layer="layout" svg:width="4.21cm" svg:height="1.199cm" svg:x="1cm" svg:y="1cm">
+     <draw:text-box>
+      <text:p>Machine Evaulation</text:p>
+      <text:p text:style-name="P1">Page 1</text:p>
+     </draw:text-box>
+    </draw:frame>
+    <draw:connector draw:style-name="gr10" draw:text-style-name="P1" draw:layer="layout" svg:x1="9.499cm" svg:y1="18.551cm" svg:x2="12.496cm" svg:y2="26.147cm" draw:start-shape="id8" draw:start-glue-point="7" draw:end-shape="id15" draw:end-glue-point="3" svg:d="m9499 18551h1498v7596h1499" svg:viewBox="0 0 2998 7597">
+     <text:p text:style-name="P1">No</text:p>
+    </draw:connector>
+    <draw:connector draw:style-name="gr11" draw:text-style-name="P1" draw:layer="layout" svg:x1="2.405cm" svg:y1="24.757cm" svg:x2="12.496cm" svg:y2="26.147cm" draw:start-shape="id10" draw:start-glue-point="2" draw:end-shape="id15" draw:end-glue-point="3" svg:d="m2405 24757v1390h10091" svg:viewBox="0 0 10092 1391">
+     <text:p/>
+    </draw:connector>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id2" draw:id="id2" draw:layer="layout" svg:width="2.827cm" svg:height="2.15cm" svg:x="1.094cm" svg:y="7.961cm">
+     <text:p text:style-name="P1"><text:span text:style-name="T4">Boot PXE CD</text:span></text:p>
+     <text:p text:style-name="P1"><text:span text:style-name="T4">Choose</text:span></text:p>
+     <text:p text:style-name="P1"><text:span text:style-name="T4">Hardware</text:span></text:p>
+     <text:p text:style-name="P1"><text:span text:style-name="T4">Detection</text:span></text:p>
+     <text:p text:style-name="P1"><text:span text:style-name="T4">Tool</text:span></text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:type="rectangle" draw:enhanced-path="M 0 0 L 21600 0 21600 21600 0 21600 0 0 Z N"/>
+    </draw:custom-shape>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id6" draw:id="id6" draw:layer="layout" svg:width="3.047cm" svg:height="2.716cm" svg:x="1cm" svg:y="10.867cm">
+     <text:p text:style-name="P1"><text:span text:style-name="T5">Is </text:span><text:span text:style-name="T6">processor</text:span></text:p>
+     <text:p text:style-name="P1"><text:span text:style-name="T5">P4 &amp; 2ghz</text:span></text:p>
+     <text:p text:style-name="P1"><text:span text:style-name="T5">or faster?</text:span></text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:glue-points="10800 0 0 10800 10800 21600 21600 10800" draw:text-areas="5400 5400 16200 16200" draw:type="diamond" draw:enhanced-path="M 10800 0 L 21600 10800 10800 21600 0 10800 10800 0 Z N"/>
+    </draw:custom-shape>
+    <draw:connector draw:style-name="gr11" draw:text-style-name="P1" draw:layer="layout" svg:x1="2.507cm" svg:y1="10.111cm" svg:x2="2.523cm" svg:y2="10.867cm" draw:start-shape="id2" draw:start-glue-point="2" draw:end-shape="id6" draw:end-glue-point="4" svg:d="m2507 10111v378h16v378" svg:viewBox="0 0 17 757">
+     <text:p/>
+    </draw:connector>
+    <draw:connector draw:style-name="gr7" draw:text-style-name="P1" draw:layer="layout" svg:x1="4.047cm" svg:y1="12.225cm" svg:x2="14.272cm" svg:y2="3.004cm" draw:start-shape="id6" draw:start-glue-point="7" draw:end-shape="id4" draw:end-glue-point="6" svg:d="m4047 12225h10225v-9221" svg:viewBox="0 0 10226 9222">
+     <text:p text:style-name="P1">No</text:p>
+    </draw:connector>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id7" draw:id="id7" draw:layer="layout" svg:width="3.236cm" svg:height="2.386cm" svg:x="5.669cm" svg:y="13.184cm">
+     <text:p text:style-name="P1"><text:span text:style-name="T4">Reboot PXE CD</text:span></text:p>
+     <text:p text:style-name="P1"><text:span text:style-name="T4">Choose</text:span><text:span text:style-name="T4"><text:line-break/></text:span><text:span text:style-name="T4">“Print Hardware</text:span></text:p>
+     <text:p text:style-name="P1"><text:span text:style-name="T4">Specs”</text:span></text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:type="rectangle" draw:enhanced-path="M 0 0 L 21600 0 21600 21600 0 21600 0 0 Z N"/>
+    </draw:custom-shape>
+    <draw:connector draw:style-name="gr11" draw:text-style-name="P1" draw:layer="layout" svg:x1="7.287cm" svg:y1="15.57cm" svg:x2="7.277cm" svg:y2="16.646cm" draw:start-shape="id7" draw:start-glue-point="2" draw:end-shape="id8" draw:end-glue-point="4" svg:d="m7287 15570v538h-10v538" svg:viewBox="0 0 11 1077">
+     <text:p/>
+    </draw:connector>
+   </draw:page>
+   <draw:page draw:name="page2" draw:style-name="dp2" draw:master-page-name="Default">
+    <draw:frame draw:style-name="gr9" draw:layer="layout" svg:width="4.21cm" svg:height="1.199cm" svg:x="1cm" svg:y="1cm">
+     <draw:text-box>
+      <text:p>Machine Evaluation</text:p>
+      <text:p text:style-name="P1">Page 2</text:p>
+     </draw:text-box>
+    </draw:frame>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id18" draw:id="id18" draw:layer="layout" svg:width="3.67cm" svg:height="3.339cm" svg:x="6.808cm" svg:y="1cm">
+     <text:p text:style-name="P1"/>
+     <text:p text:style-name="P1">Does machine</text:p>
+     <text:p text:style-name="P1">have add-in</text:p>
+     <text:p text:style-name="P1">NIC?</text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:glue-points="10800 0 0 10800 10800 21600 21600 10800" draw:text-areas="5400 5400 16200 16200" draw:type="diamond" draw:enhanced-path="M 10800 0 L 21600 10800 10800 21600 0 10800 10800 0 Z N"/>
+    </draw:custom-shape>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id20" draw:id="id20" draw:layer="layout" svg:width="3.775cm" svg:height="3.494cm" svg:x="6.737cm" svg:y="7.937cm">
+     <text:p text:style-name="P1"/>
+     <text:p text:style-name="P1">Does machine</text:p>
+     <text:p text:style-name="P1">Have onboard</text:p>
+     <text:p text:style-name="P1">NIC?</text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:glue-points="10800 0 0 10800 10800 21600 21600 10800" draw:text-areas="5400 5400 16200 16200" draw:type="diamond" draw:enhanced-path="M 10800 0 L 21600 10800 10800 21600 0 10800 10800 0 Z N"/>
+    </draw:custom-shape>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id19" draw:id="id19" draw:layer="layout" svg:width="4.165cm" svg:height="1.306cm" svg:x="4.611cm" svg:y="5.188cm">
+     <text:p text:style-name="P1">Remove NIC card</text:p>
+     <text:p text:style-name="P1">Place in test queue</text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:type="rectangle" draw:enhanced-path="M 0 0 L 21600 0 21600 21600 0 21600 0 0 Z N"/>
+    </draw:custom-shape>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id16" draw:id="id16" draw:layer="layout" svg:width="4.269cm" svg:height="3.74cm" svg:x="6.456cm" svg:y="12.736cm">
+     <text:p text:style-name="P1"/>
+     <text:p text:style-name="P1">Does machine</text:p>
+     <text:p text:style-name="P1">PXE boot</text:p>
+     <text:p text:style-name="P1">using onboard</text:p>
+     <text:p text:style-name="P1">NIC?</text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:glue-points="10800 0 0 10800 10800 21600 21600 10800" draw:text-areas="5400 5400 16200 16200" draw:type="diamond" draw:enhanced-path="M 10800 0 L 21600 10800 10800 21600 0 10800 10800 0 Z N"/>
+    </draw:custom-shape>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id17" draw:id="id17" draw:layer="layout" svg:width="3.14cm" svg:height="2.293cm" svg:x="1.657cm" svg:y="13.44cm">
+     <text:p text:style-name="P1">Put tape over</text:p>
+     <text:p text:style-name="P1">RJ45 port</text:p>
+     <text:p text:style-name="P1">Label “BAD”</text:p>
+     <text:p text:style-name="P1">Note on sheet</text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:type="rectangle" draw:enhanced-path="M 0 0 L 21600 0 21600 21600 0 21600 0 0 Z N"/>
+    </draw:custom-shape>
+    <draw:connector draw:style-name="gr8" draw:text-style-name="P1" draw:layer="layout" svg:x1="6.456cm" svg:y1="14.606cm" svg:x2="4.797cm" svg:y2="14.586cm" draw:start-shape="id16" draw:start-glue-point="5" draw:end-shape="id17" draw:end-glue-point="1" svg:d="m6456 14606h-830v-20h-829" svg:viewBox="0 0 1660 21">
+     <text:p text:style-name="P1">No</text:p>
+    </draw:connector>
+    <draw:connector draw:style-name="gr8" draw:text-style-name="P1" draw:layer="layout" svg:x1="8.643cm" svg:y1="4.339cm" svg:x2="6.693cm" svg:y2="5.188cm" draw:start-shape="id18" draw:start-glue-point="6" draw:end-shape="id19" draw:end-glue-point="0" svg:d="m8643 4339v425h-1950v424" svg:viewBox="0 0 1951 850">
+     <text:p text:style-name="P1">Yes</text:p>
+    </draw:connector>
+    <draw:connector draw:style-name="gr6" draw:text-style-name="P1" draw:layer="layout" draw:line-skew="-0.073cm" svg:x1="6.693cm" svg:y1="6.494cm" svg:x2="8.624cm" svg:y2="7.937cm" draw:start-shape="id19" draw:start-glue-point="2" draw:end-shape="id20" draw:end-glue-point="4" svg:d="m6693 6494v649h1931v794" svg:viewBox="0 0 1932 1444">
+     <text:p/>
+    </draw:connector>
+    <draw:connector draw:style-name="gr12" draw:text-style-name="P1" draw:layer="layout" draw:line-skew="0cm 0.618cm" svg:x1="10.478cm" svg:y1="2.669cm" svg:x2="8.624cm" svg:y2="7.937cm" draw:start-shape="id18" draw:start-glue-point="7" draw:end-shape="id20" draw:end-glue-point="4" svg:d="m10478 2669h502v4087h-2356v1181" svg:viewBox="0 0 2357 5269">
+     <svg:title>No</svg:title>
+     <text:p text:style-name="P1">No</text:p>
+    </draw:connector>
+    <draw:connector draw:style-name="gr8" draw:text-style-name="P1" draw:layer="layout" svg:x1="8.624cm" svg:y1="11.431cm" svg:x2="8.591cm" svg:y2="12.736cm" draw:start-shape="id20" draw:start-glue-point="6" draw:end-shape="id16" draw:end-glue-point="4" svg:d="m8624 11431v653h-33v652" svg:viewBox="0 0 34 1306">
+     <text:p text:style-name="P1">Yes</text:p>
+    </draw:connector>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id21" draw:id="id21" draw:layer="layout" svg:width="3.634cm" svg:height="1.481cm" svg:x="6.889cm" svg:y="17.845cm">
+     <text:p text:style-name="P1">Mark on sheet</text:p>
+     <text:p text:style-name="P1">That NIC works</text:p>
+     <text:p text:style-name="P1">Turn power off</text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:type="rectangle" draw:enhanced-path="M 0 0 L 21600 0 21600 21600 0 21600 0 0 Z N"/>
+    </draw:custom-shape>
+    <draw:connector draw:style-name="gr8" draw:text-style-name="P1" draw:layer="layout" svg:x1="8.591cm" svg:y1="16.476cm" svg:x2="8.706cm" svg:y2="17.845cm" draw:start-shape="id16" draw:start-glue-point="6" draw:end-shape="id21" draw:end-glue-point="0" svg:d="m8591 16476v685h115v684" svg:viewBox="0 0 116 1370">
+     <text:p text:style-name="P1">Yes</text:p>
+    </draw:connector>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id22" draw:id="id22" draw:layer="layout" svg:width="3.597cm" svg:height="3.645cm" svg:x="6.88cm" svg:y="20.677cm">
+     <text:p text:style-name="P1">Is CD/DVD</text:p>
+     <text:p text:style-name="P1">Cosmetically</text:p>
+     <text:p text:style-name="P1">proprietary?</text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:glue-points="10800 0 0 10800 10800 21600 21600 10800" draw:text-areas="5400 5400 16200 16200" draw:type="diamond" draw:enhanced-path="M 10800 0 L 21600 10800 10800 21600 0 10800 10800 0 Z N"/>
+    </draw:custom-shape>
+    <draw:connector draw:style-name="gr12" draw:text-style-name="P1" draw:layer="layout" draw:line-skew="0cm 3.732cm" svg:x1="10.512cm" svg:y1="9.684cm" svg:x2="8.678cm" svg:y2="20.677cm" draw:start-shape="id20" draw:start-glue-point="7" draw:end-shape="id22" draw:end-glue-point="4" svg:d="m10512 9684h501v10102h-2335v891" svg:viewBox="0 0 2336 10994">
+     <text:p text:style-name="P1">No</text:p>
+    </draw:connector>
+    <draw:connector draw:style-name="gr6" draw:text-style-name="P1" draw:layer="layout" svg:x1="8.706cm" svg:y1="19.326cm" svg:x2="8.678cm" svg:y2="20.677cm" draw:start-shape="id21" draw:start-glue-point="2" draw:end-shape="id22" draw:end-glue-point="4" svg:d="m8706 19326v675h-28v676" svg:viewBox="0 0 29 1352">
+     <text:p/>
+    </draw:connector>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id23" draw:id="id23" draw:layer="layout" svg:width="3.278cm" svg:height="1.817cm" svg:x="12.212cm" svg:y="15.877cm">
+     <text:p text:style-name="P1">Remove</text:p>
+     <text:p text:style-name="P1">CD/DVD drive</text:p>
+     <text:p text:style-name="P1">&amp; cables</text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:type="rectangle" draw:enhanced-path="M 0 0 L 21600 0 21600 21600 0 21600 0 0 Z N"/>
+    </draw:custom-shape>
+    <draw:connector draw:style-name="gr7" draw:text-style-name="P1" draw:layer="layout" svg:x1="10.477cm" svg:y1="22.5cm" svg:x2="12.212cm" svg:y2="16.785cm" draw:start-shape="id22" draw:start-glue-point="7" draw:end-shape="id23" draw:end-glue-point="3" svg:d="m10477 22500h868v-5715h867" svg:viewBox="0 0 1736 5716">
+     <text:p text:style-name="P1">No</text:p>
+    </draw:connector>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id24" draw:id="id24" draw:layer="layout" svg:width="3.277cm" svg:height="2.14cm" svg:x="1cm" svg:y="21.406cm">
+     <text:p text:style-name="P1">Leave CD/DVD</text:p>
+     <text:p text:style-name="P1">Drive in machine</text:p>
+     <text:p text:style-name="P1">But unplug &amp;</text:p>
+     <text:p text:style-name="P1">Remove cables</text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:type="rectangle" draw:enhanced-path="M 0 0 L 21600 0 21600 21600 0 21600 0 0 Z N"/>
+    </draw:custom-shape>
+    <draw:connector draw:style-name="gr7" draw:text-style-name="P1" draw:layer="layout" svg:x1="6.88cm" svg:y1="22.5cm" svg:x2="4.277cm" svg:y2="22.476cm" draw:start-shape="id22" draw:start-glue-point="5" draw:end-shape="id24" draw:end-glue-point="1" svg:d="m6880 22500h-1302v-24h-1301" svg:viewBox="0 0 2604 25">
+     <text:p text:style-name="P1">Yes</text:p>
+    </draw:connector>
+    <draw:connector draw:style-name="gr11" draw:text-style-name="P1" draw:layer="layout" draw:line-skew="1.582cm" svg:x1="3.227cm" svg:y1="15.733cm" svg:x2="8.678cm" svg:y2="20.677cm" draw:start-shape="id17" draw:start-glue-point="2" draw:end-shape="id22" draw:end-glue-point="4" svg:d="m3227 15733v4053h5451v891" svg:viewBox="0 0 5452 4945">
+     <text:p/>
+    </draw:connector>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id25" draw:id="id25" draw:layer="layout" svg:width="3.554cm" svg:height="1.311cm" svg:x="7.226cm" svg:y="25.629cm">
+     <text:p text:style-name="P1">Go on to</text:p>
+     <text:p text:style-name="P1">Next page</text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:type="rectangle" draw:enhanced-path="M 0 0 L 21600 0 21600 21600 0 21600 0 0 Z N"/>
+    </draw:custom-shape>
+    <draw:connector draw:style-name="gr11" draw:text-style-name="P1" draw:layer="layout" svg:x1="2.638cm" svg:y1="23.546cm" svg:x2="7.226cm" svg:y2="26.284cm" draw:start-shape="id24" draw:start-glue-point="2" draw:end-shape="id25" draw:end-glue-point="3" svg:d="m2638 23546v2738h4588" svg:viewBox="0 0 4589 2739">
+     <text:p/>
+    </draw:connector>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id26" draw:id="id26" draw:layer="layout" svg:width="3.175cm" svg:height="2.999cm" svg:x="12.252cm" svg:y="18.627cm">
+     <text:p text:style-name="P1">Is drive just</text:p>
+     <text:p text:style-name="P1">CD-ROM?</text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:glue-points="10800 0 0 10800 10800 21600 21600 10800" draw:text-areas="5400 5400 16200 16200" draw:type="flowchart-decision" draw:enhanced-path="M 0 10800 L 10800 0 21600 10800 10800 21600 0 10800 Z N"/>
+    </draw:custom-shape>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id27" draw:id="id27" draw:layer="layout" svg:width="2.69cm" svg:height="0.838cm" svg:x="12.486cm" svg:y="22.716cm">
+     <text:p text:style-name="P1">Recycle drive</text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:type="rectangle" draw:enhanced-path="M 0 0 L 21600 0 21600 21600 0 21600 0 0 Z N"/>
+    </draw:custom-shape>
+    <draw:connector draw:style-name="gr11" draw:text-style-name="P1" draw:layer="layout" svg:x1="13.851cm" svg:y1="17.694cm" svg:x2="13.84cm" svg:y2="18.627cm" draw:start-shape="id23" draw:start-glue-point="2" draw:end-shape="id26" draw:end-glue-point="4" svg:d="m13851 17694v466h-11v467" svg:viewBox="0 0 12 934">
+     <text:p/>
+    </draw:connector>
+    <draw:connector draw:style-name="gr5" draw:text-style-name="P1" draw:layer="layout" svg:x1="13.84cm" svg:y1="21.626cm" svg:x2="13.831cm" svg:y2="22.716cm" draw:start-shape="id26" draw:start-glue-point="6" draw:end-shape="id27" draw:end-glue-point="0" svg:d="m13840 21626v545h-9v545" svg:viewBox="0 0 10 1091">
+     <text:p text:style-name="P1">Yes</text:p>
+    </draw:connector>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id28" draw:id="id28" draw:layer="layout" svg:width="3.619cm" svg:height="3.138cm" svg:x="16.971cm" svg:y="18.556cm">
+     <text:p text:style-name="P1">Put masking tape</text:p>
+     <text:p text:style-name="P1">on top, write</text:p>
+     <text:p text:style-name="P1">drive type on</text:p>
+     <text:p text:style-name="P1">tape, place in</text:p>
+     <text:p text:style-name="P1">Test queue</text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:type="rectangle" draw:enhanced-path="M 0 0 L 21600 0 21600 21600 0 21600 0 0 Z N"/>
+    </draw:custom-shape>
+    <draw:connector draw:style-name="gr13" draw:text-style-name="P1" draw:layer="layout" svg:x1="15.427cm" svg:y1="20.127cm" svg:x2="16.971cm" svg:y2="20.125cm" draw:start-shape="id26" draw:start-glue-point="7" draw:end-shape="id28" draw:end-glue-point="3" svg:d="m15427 20127h772v-2h772" svg:viewBox="0 0 1545 3">
+     <text:p text:style-name="P1">No</text:p>
+    </draw:connector>
+    <draw:connector draw:style-name="gr11" draw:text-style-name="P1" draw:layer="layout" svg:x1="18.78cm" svg:y1="21.694cm" svg:x2="10.78cm" svg:y2="26.284cm" draw:start-shape="id28" draw:start-glue-point="2" draw:end-shape="id25" draw:end-glue-point="1" svg:d="m18780 21694v4590h-8000" svg:viewBox="0 0 8001 4591">
+     <text:p/>
+    </draw:connector>
+    <draw:connector draw:style-name="gr11" draw:text-style-name="P1" draw:layer="layout" svg:x1="13.831cm" svg:y1="23.554cm" svg:x2="10.78cm" svg:y2="26.284cm" draw:start-shape="id27" draw:start-glue-point="2" draw:end-shape="id25" draw:end-glue-point="1" svg:d="m13831 23554v2730h-3051" svg:viewBox="0 0 3052 2731">
+     <text:p/>
+    </draw:connector>
+   </draw:page>
+   <draw:page draw:name="page3" draw:style-name="dp2" draw:master-page-name="Default">
+    <draw:frame draw:style-name="gr9" draw:layer="layout" svg:width="4.21cm" svg:height="1.199cm" svg:x="1cm" svg:y="1cm">
+     <draw:text-box>
+      <text:p>Machine Evaluation</text:p>
+      <text:p text:style-name="P1">Page 3</text:p>
+     </draw:text-box>
+    </draw:frame>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id32" draw:id="id32" draw:layer="layout" svg:width="9.953cm" svg:height="1.658cm" svg:x="5.686cm" svg:y="12.595cm">
+     <text:p text:style-name="P1">Remove any other expansion cards</text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:type="rectangle" draw:enhanced-path="M 0 0 L 21600 0 21600 21600 0 21600 0 0 Z N"/>
+    </draw:custom-shape>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id33" draw:id="id33" draw:layer="layout" svg:width="10.07cm" svg:height="1.934cm" svg:x="5.607cm" svg:y="16.707cm">
+     <text:p text:style-name="P1">Remove any other cables, including for Floppy drive, </text:p>
+     <text:p text:style-name="P1">but leave floppy drive in</text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:type="rectangle" draw:enhanced-path="M 0 0 L 21600 0 21600 21600 0 21600 0 0 Z N"/>
+    </draw:custom-shape>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id29" draw:id="id29" draw:layer="layout" svg:width="9.873cm" svg:height="1.724cm" svg:x="5.725cm" svg:y="1.198cm">
+     <text:p text:style-name="P1">Turn power off</text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:type="rectangle" draw:enhanced-path="M 0 0 L 21600 0 21600 21600 0 21600 0 0 Z N"/>
+    </draw:custom-shape>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id30" draw:id="id30" draw:layer="layout" svg:width="9.992cm" svg:height="1.934cm" svg:x="5.647cm" svg:y="5.095cm">
+     <text:p text:style-name="P1">Remove hard drive and cables,</text:p>
+     <text:p text:style-name="P1">Write drive size on drive with sharpie,</text:p>
+     <text:p text:style-name="P1">Put in DBAN queue</text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:type="rectangle" draw:enhanced-path="M 0 0 L 21600 0 21600 21600 0 21600 0 0 Z N"/>
+    </draw:custom-shape>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id31" draw:id="id31" draw:layer="layout" svg:width="10.031cm" svg:height="1.777cm" svg:x="5.646cm" svg:y="8.767cm">
+     <text:p text:style-name="P1">Remove RAM, use masking tape to label RAM </text:p>
+     <text:p text:style-name="P1">size &amp; speed, put in RAM-testing queue</text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:type="rectangle" draw:enhanced-path="M 0 0 L 21600 0 21600 21600 0 21600 0 0 Z N"/>
+    </draw:custom-shape>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id34" draw:id="id34" draw:layer="layout" svg:width="10.109cm" svg:height="1.778cm" svg:x="5.606cm" svg:y="20.378cm">
+     <text:p text:style-name="P1">Install cover panels for any empty</text:p>
+     <text:p text:style-name="P1">Expansion slots</text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:type="rectangle" draw:enhanced-path="M 0 0 L 21600 0 21600 21600 0 21600 0 0 Z N"/>
+    </draw:custom-shape>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id35" draw:id="id35" draw:layer="layout" svg:width="10.031cm" svg:height="2.014cm" svg:x="5.646cm" svg:y="23.932cm">
+     <text:p text:style-name="P1">Close machine up, tape spec sheet to case,</text:p>
+     <text:p text:style-name="P1">place in RFB section in Build room</text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:type="rectangle" draw:enhanced-path="M 0 0 L 21600 0 21600 21600 0 21600 0 0 Z N"/>
+    </draw:custom-shape>
+    <draw:connector draw:style-name="gr11" draw:text-style-name="P1" draw:layer="layout" svg:x1="10.661cm" svg:y1="2.922cm" svg:x2="10.643cm" svg:y2="5.095cm" draw:start-shape="id29" draw:start-glue-point="2" draw:end-shape="id30" draw:end-glue-point="0" svg:d="m10661 2922v1087h-18v1086" svg:viewBox="0 0 19 2174">
+     <text:p/>
+    </draw:connector>
+    <draw:connector draw:style-name="gr11" draw:text-style-name="P1" draw:layer="layout" svg:x1="10.643cm" svg:y1="7.029cm" svg:x2="10.661cm" svg:y2="8.767cm" draw:start-shape="id30" draw:start-glue-point="2" draw:end-shape="id31" draw:end-glue-point="0" svg:d="m10643 7029v869h18v869" svg:viewBox="0 0 19 1739">
+     <text:p/>
+    </draw:connector>
+    <draw:connector draw:style-name="gr11" draw:text-style-name="P1" draw:layer="layout" svg:x1="10.661cm" svg:y1="10.544cm" svg:x2="10.662cm" svg:y2="12.595cm" draw:start-shape="id31" draw:start-glue-point="2" draw:end-shape="id32" draw:end-glue-point="0" svg:d="m10661 10544v1025h1v1026" svg:viewBox="0 0 2 2052">
+     <text:p/>
+    </draw:connector>
+    <draw:connector draw:style-name="gr11" draw:text-style-name="P1" draw:layer="layout" svg:x1="10.662cm" svg:y1="14.253cm" svg:x2="10.642cm" svg:y2="16.707cm" draw:start-shape="id32" draw:start-glue-point="2" draw:end-shape="id33" draw:end-glue-point="0" svg:d="m10662 14253v1227h-20v1227" svg:viewBox="0 0 21 2455">
+     <text:p/>
+    </draw:connector>
+    <draw:connector draw:style-name="gr11" draw:text-style-name="P1" draw:layer="layout" svg:x1="10.642cm" svg:y1="18.641cm" svg:x2="10.66cm" svg:y2="20.378cm" draw:start-shape="id33" draw:start-glue-point="2" draw:end-shape="id34" draw:end-glue-point="0" svg:d="m10642 18641v869h18v868" svg:viewBox="0 0 19 1738">
+     <text:p/>
+    </draw:connector>
+    <draw:connector draw:style-name="gr11" draw:text-style-name="P1" draw:layer="layout" svg:x1="10.66cm" svg:y1="22.156cm" svg:x2="10.661cm" svg:y2="23.932cm" draw:start-shape="id34" draw:start-glue-point="2" draw:end-shape="id35" draw:end-glue-point="0" svg:d="m10660 22156v888h1v888" svg:viewBox="0 0 2 1777">
+     <text:p/>
+    </draw:connector>
+   </draw:page>
+   <draw:page draw:name="page4" draw:style-name="dp2" draw:master-page-name="Default">
+    <draw:frame draw:style-name="gr9" draw:layer="layout" svg:width="4.21cm" svg:height="1.199cm" svg:x="1cm" svg:y="1cm">
+     <draw:text-box>
+      <text:p>Machine Evaluation</text:p>
+      <text:p>P3 or Older page</text:p>
+     </draw:text-box>
+    </draw:frame>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id36" draw:id="id36" draw:layer="layout" svg:width="4.384cm" svg:height="4.146cm" svg:x="8.054cm" svg:y="3.804cm">
+     <text:p text:style-name="P1">Is optical drive</text:p>
+     <text:p text:style-name="P1">CD-RW or</text:p>
+     <text:p text:style-name="P1">DVD-R/RW?</text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:glue-points="10800 0 0 10800 10800 21600 21600 10800" draw:text-areas="5400 5400 16200 16200" draw:type="flowchart-decision" draw:enhanced-path="M 0 10800 L 10800 0 21600 10800 10800 21600 0 10800 Z N"/>
+    </draw:custom-shape>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P5" draw:layer="layout" svg:width="8.846cm" svg:height="2.014cm" svg:x="6.358cm" svg:y="1cm">
+     <text:p text:style-name="P1"><text:span text:style-name="T7">P3 or older machines are recycled,</text:span></text:p>
+     <text:p text:style-name="P1"><text:span text:style-name="T7">Although some components may be </text:span></text:p>
+     <text:p text:style-name="P1"><text:span text:style-name="T7">Worth saving</text:span></text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:type="rectangle" draw:enhanced-path="M 0 0 L 21600 0 21600 21600 0 21600 0 0 Z N"/>
+    </draw:custom-shape>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id38" draw:id="id38" draw:layer="layout" svg:width="4.147cm" svg:height="1.382cm" svg:x="8.173cm" svg:y="9.361cm">
+     <text:p text:style-name="P1">Remove &amp; place in</text:p>
+     <text:p text:style-name="P1">To-be-tested queue</text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:type="rectangle" draw:enhanced-path="M 0 0 L 21600 0 21600 21600 0 21600 0 0 Z N"/>
+    </draw:custom-shape>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id37" draw:id="id37" draw:layer="layout" svg:width="3.989cm" svg:height="1.935cm" svg:x="1.076cm" svg:y="4.898cm">
+     <text:p text:style-name="P1">Recycle</text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:type="rectangle" draw:enhanced-path="M 0 0 L 21600 0 21600 21600 0 21600 0 0 Z N"/>
+    </draw:custom-shape>
+    <draw:connector draw:style-name="gr14" draw:text-style-name="P1" draw:layer="layout" svg:x1="8.054cm" svg:y1="5.877cm" svg:x2="5.065cm" svg:y2="5.865cm" draw:start-shape="id36" draw:start-glue-point="5" draw:end-shape="id37" draw:end-glue-point="1" svg:d="m8054 5877h-1495v-12h-1494" svg:viewBox="0 0 2990 13">
+     <text:p text:style-name="P1">No</text:p>
+    </draw:connector>
+    <draw:connector draw:style-name="gr8" draw:text-style-name="P1" draw:layer="layout" svg:x1="10.246cm" svg:y1="7.95cm" svg:x2="10.246cm" svg:y2="9.361cm" draw:start-shape="id36" draw:start-glue-point="6" draw:end-shape="id38" draw:end-glue-point="0" svg:d="m10246 7950v1411" svg:viewBox="0 0 1 1412">
+     <text:p text:style-name="P1">Yes</text:p>
+    </draw:connector>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id39" draw:id="id39" draw:layer="layout" svg:width="4.661cm" svg:height="4.186cm" svg:x="7.896cm" svg:y="11.57cm">
+     <text:p text:style-name="P1">Are any RAM sticks</text:p>
+     <text:p text:style-name="P1">256MB or greater?</text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:glue-points="10800 0 0 10800 10800 21600 21600 10800" draw:text-areas="5400 5400 16200 16200" draw:type="flowchart-decision" draw:enhanced-path="M 0 10800 L 10800 0 21600 10800 10800 21600 0 10800 Z N"/>
+    </draw:custom-shape>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id40" draw:id="id40" draw:layer="layout" svg:width="3.989cm" svg:height="1.935cm" svg:x="1cm" svg:y="12.678cm">
+     <text:p text:style-name="P1">Recycle</text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:type="rectangle" draw:enhanced-path="M 0 0 L 21600 0 21600 21600 0 21600 0 0 Z N"/>
+    </draw:custom-shape>
+    <draw:connector draw:style-name="gr14" draw:text-style-name="P1" draw:layer="layout" svg:x1="7.896cm" svg:y1="13.663cm" svg:x2="4.989cm" svg:y2="13.645cm" draw:start-shape="id39" draw:start-glue-point="5" draw:end-shape="id40" draw:end-glue-point="1" svg:d="m7896 13663h-1454v-18h-1453" svg:viewBox="0 0 2908 19">
+     <text:p text:style-name="P1">No</text:p>
+    </draw:connector>
+    <draw:connector draw:style-name="gr11" draw:text-style-name="P1" draw:layer="layout" svg:x1="10.246cm" svg:y1="10.743cm" svg:x2="10.226cm" svg:y2="11.57cm" draw:start-shape="id38" draw:start-glue-point="2" draw:end-shape="id39" draw:end-glue-point="4" svg:d="m10246 10743v414h-20v413" svg:viewBox="0 0 21 828">
+     <text:p/>
+    </draw:connector>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id41" draw:id="id41" draw:layer="layout" svg:width="4.147cm" svg:height="1.382cm" svg:x="8.174cm" svg:y="16.903cm">
+     <text:p text:style-name="P1">Remove &amp; place in</text:p>
+     <text:p text:style-name="P1">To-be-tested queue</text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:type="rectangle" draw:enhanced-path="M 0 0 L 21600 0 21600 21600 0 21600 0 0 Z N"/>
+    </draw:custom-shape>
+    <draw:connector draw:style-name="gr11" draw:text-style-name="P1" draw:layer="layout" svg:x1="10.226cm" svg:y1="15.756cm" svg:x2="10.247cm" svg:y2="16.903cm" draw:start-shape="id39" draw:start-glue-point="6" draw:end-shape="id41" draw:end-glue-point="0" svg:d="m10226 15756v574h21v573" svg:viewBox="0 0 22 1148">
+     <text:p/>
+    </draw:connector>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id42" draw:id="id42" draw:layer="layout" svg:width="4.265cm" svg:height="4.147cm" svg:x="8.095cm" svg:y="19.192cm">
+     <text:p text:style-name="P1">Is hard disk</text:p>
+     <text:p text:style-name="P1">20GB or larger?</text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:glue-points="10800 0 0 10800 10800 21600 21600 10800" draw:text-areas="5400 5400 16200 16200" draw:type="flowchart-decision" draw:enhanced-path="M 0 10800 L 10800 0 21600 10800 10800 21600 0 10800 Z N"/>
+    </draw:custom-shape>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id43" draw:id="id43" draw:layer="layout" svg:width="4.607cm" svg:height="1.935cm" svg:x="1cm" svg:y="20.302cm">
+     <text:p text:style-name="P1">Remove &amp; Put in </text:p>
+     <text:p text:style-name="P1">To-be-SPIKED box</text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:type="rectangle" draw:enhanced-path="M 0 0 L 21600 0 21600 21600 0 21600 0 0 Z N"/>
+    </draw:custom-shape>
+    <draw:custom-shape draw:style-name="gr1" draw:text-style-name="P1" xml:id="id44" draw:id="id44" draw:layer="layout" svg:width="4.423cm" svg:height="2.061cm" svg:x="8.016cm" svg:y="24.879cm">
+     <text:p text:style-name="P1">Remove &amp; place in</text:p>
+     <text:p text:style-name="P1">DBAN queue</text:p>
+     <draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:type="rectangle" draw:enhanced-path="M 0 0 L 21600 0 21600 21600 0 21600 0 0 Z N"/>
+    </draw:custom-shape>
+    <draw:connector draw:style-name="gr14" draw:text-style-name="P1" draw:layer="layout" svg:x1="8.095cm" svg:y1="21.265cm" svg:x2="5.607cm" svg:y2="21.269cm" draw:start-shape="id42" draw:start-glue-point="5" draw:end-shape="id43" draw:end-glue-point="1" svg:d="m8095 21265h-1245v4h-1243" svg:viewBox="0 0 2489 5">
+     <text:p text:style-name="P1">No</text:p>
+    </draw:connector>
+    <draw:connector draw:style-name="gr11" draw:text-style-name="P1" draw:layer="layout" svg:x1="10.247cm" svg:y1="18.285cm" svg:x2="10.228cm" svg:y2="19.192cm" draw:start-shape="id41" draw:start-glue-point="2" draw:end-shape="id42" draw:end-glue-point="4" svg:d="m10247 18285v453h-19v454" svg:viewBox="0 0 20 908">
+     <text:p/>
+    </draw:connector>
+    <draw:connector draw:style-name="gr11" draw:text-style-name="P1" draw:layer="layout" svg:x1="10.228cm" svg:y1="23.339cm" svg:x2="10.227cm" svg:y2="24.879cm" draw:start-shape="id42" draw:start-glue-point="6" draw:end-shape="id44" draw:end-glue-point="0" svg:d="m10228 23339v770h-1v770" svg:viewBox="0 0 2 1541">
+     <text:p/>
+    </draw:connector>
+   </draw:page>
+  </office:drawing>
+ </office:body>
+</office:document>

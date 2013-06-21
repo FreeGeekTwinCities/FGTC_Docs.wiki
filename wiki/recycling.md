@@ -1,1 +1,1 @@
-Materials that aren't going to be reused (via the [Testing](/wiki/testing)/[Build](/wiki/build) pathway) need to be broken down and recycled.
+Equipment that has been rejected by [Testing](/wiki/testing), [Build](/wiki/build), or the [Store](/wiki/store) is sent to the [Recycling Area](/wiki/recycling area) area to be scrapped.  

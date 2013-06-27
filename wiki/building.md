@@ -1,1 +1,0 @@
-Free Geek Twin Cities is currently located at 2537 25th Avenue South, Minneapolis, Minnesota 55404.  Our entrance is in the rear of the building, and parking is also in the rear.

@@ -1,0 +1,5 @@
+Free Geek Twin Cities is currently located at 2537 25th Avenue South, Minneapolis, Minnesota 55404.  Our entrance is in the rear of the building, and parking is also in the rear.
+
+The building is unmarked except for the addresses, which are hard to read from the street and are partially obscured by trees.
+
+The North half and the South half of the building, each have their own address.  Free Geek occupies the back half of the Southern address.  The area near the front door is currently vacant, and the remainder of the Southern address is occupied by some friends of the building owners, who are doing some silk screen printing as a side business.  The front half of the Northern address is occupied by RSVP Vacation and the back half is Twin Cities Filter (who also own this building and the building to the immediate North).

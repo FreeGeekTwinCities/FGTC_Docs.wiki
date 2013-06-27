@@ -7,3 +7,4 @@
 * [Sales](sales/index)
 * [Outreach](/wiki/outreach)
 * [Administrative](/wiki/admin)
+* [Building](/wiki/building)

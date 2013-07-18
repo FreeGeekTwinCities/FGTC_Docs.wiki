@@ -10,7 +10,7 @@ http://freegeektwincities.org
 # Topics
 
 * [Intake](/wiki/intake)
-* [Recycling](/wiki/recycling)
+* [Recycling](/recycling)
 * [Testing](/wiki/testing)
 * [Build](/wiki/build)
 * [Sales](sales/index)

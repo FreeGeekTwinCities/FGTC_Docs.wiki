@@ -16,7 +16,7 @@ The basics are:
 
 ## HTML
 
-You can also write wiki pages in [HTML](https://developer.mozilla.org/en-US/learn/html) - for instance, to make an ordered list: `<ol>
+You can also write wiki pages in [HTML](https://developer.mozilla.org/en-US/learn/html) - for instance, to make an [ordered list](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ol#Simple_example): `<ol>
 <li>Item 1</li>
 <li>Item 2</li>
 </ol>`

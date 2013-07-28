@@ -1,0 +1,1 @@
+OpenERP is the [ERP](ERP) package used to track information at Free Geek Twin Cities; we've also developed [Portero](portero) as a simpler OpenERP "front-end" for routine volunteer tasks.

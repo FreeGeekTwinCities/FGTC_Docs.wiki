@@ -4,7 +4,7 @@ A wiki is a set of software that both _stores_ information (like any website) an
 
 # Wiki Syntax
 
-This wiki can use files written in a few different "languages" (or syntaxes), of which the main ones are Markdown and HTML.
+This wiki can use files written in a few different "languages" (or syntaxes), of which the main ones are [Markdown](#Markdown) and [HTML](#HTML).
 
 ## Markdown
 

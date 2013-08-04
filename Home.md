@@ -5,7 +5,7 @@ Welcome to the [wiki](about)!
 If you're new to wikis (or just _this_ wiki), you can learn to edit things at [WikiHowTo](wiki-howto) and experiment in the [Sandbox](sandbox).
 
 ## New(-ish) Stuff
-* [Moving to OpenERP, Part 2: Sales](wiki/openerp-sales)
+* [Moving to OpenERP, Part 2: Sales](wiki/Sales-and-Receipts)
 * [Moving to OpenERP, Part 1: Portero](wiki/portero)
 
 ## Other things you can find here

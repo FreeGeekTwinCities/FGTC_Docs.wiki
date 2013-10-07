@@ -9,12 +9,11 @@ http://freegeektwincities.org
 
 # Topics
 
-* [Intake](/wiki/intake)
-* [Recycling](/wiki/recycling)
-* [Testing](/wiki/testing)
-* [Build](wiki/build)
-* [Sales](sales/index)
-* [Outreach](wiki/outreach)
+* [Intake](intake)
+* [Recycling](recycling)
+* [Testing](testing)
+* [Build](build)
+* [Sales](sales)
+* [Outreach](outreach)
 * [[Our Space]]
-* [Administrative](wiki/admin)
-* [Building](wiki/building)
+* [Administrative](admin)

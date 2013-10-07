@@ -1,0 +1,26 @@
+---
+  # Configuration sample file for Jingo (YAML)
+  application:
+    title: "Jingo"
+    repository: "/home/dunn0172/Projects/FGTC_Docs.wiki"
+    docSubdir: ""
+    remote: ""
+    pushInterval: 30
+    secret: "change me"
+  server:
+    hostname: "localhost"
+    port: 6067
+    localOnly: false
+    baseUrl: "http://localhost:6067"
+  authorization:
+    anonRead: true
+    validMatches: ".+"
+  authentication:
+    google:
+      enabled: true
+    alone:
+      enabled: false
+      username: ""
+      passwordHash: ""
+      email: ""
+

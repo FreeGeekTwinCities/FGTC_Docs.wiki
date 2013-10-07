@@ -13,4 +13,4 @@ Moving to OpenERP, Part 1: Portero
 [[Meeting Minutes]]
 [[New Volunteer Tour]]
 [[New Volunteer Tips]]
-[[The Changelog]]
+The [[Changelog]]

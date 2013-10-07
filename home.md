@@ -1,7 +1,7 @@
 # home
 Welcome to the wiki!
 
-If you're new to wikis (or just this wiki), you can learn to edit things at [[WikiHowTo]] and experiment in the [[Sandbox]].
+If you're new to wikis (or just this wiki), you can learn to edit things at [[Wiki Howto]] and experiment in the [[Sandbox]].
 
 ### New(-ish) Stuff
 

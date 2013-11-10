@@ -1,5 +1,5 @@
 # Mailing Lists
-We currently use [[DreamHost]] mailing lists for "staff" discussion.
+We currently use [[DreamHost]] [mailing lists](http://wiki.dreamhost.com/Discussion_Lists) for "staff" discussion.
 
 To add someone to the mailing list:
 

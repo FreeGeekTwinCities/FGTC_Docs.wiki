@@ -17,3 +17,5 @@ http://freegeektwincities.org
 * [Outreach](outreach)
 * [[Our Space]]
 * [Administrative](admin)
+
+_Need to log in? Try: fgtc/freegeek_

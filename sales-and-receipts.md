@@ -92,6 +92,8 @@ To enter a sales order:
 ![Register Payment](openerp-payinvoice.png)
 
 Here's a brief video outlining the Sales Order entry process:
+
 <iframe width="480" height="360" src="//www.youtube.com/embed/rLayTfhB6uc" frameborder="0" allowfullscreen></iframe>
+http://youtu.be/rLayTfhB6uc
 
 (also available on the Internet Archive: https://archive.org/details/OpenerpSaleEntry)

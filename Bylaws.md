@@ -138,7 +138,7 @@ The Corporation shall have no seal.
 
 Notwithstanding any other provision in these Bylaws, no Officer or agent of this Corporation shall have authority to borrow any funds on behalf of the Corporation, or to hypothecate any assets thereof, for corporate purposes or otherwise, except as expressly stated in a resolution approved by a majority of Directors, duly entered in the minutes of the Board. No loans shall be made by the Corporation to any Director or Officer.
 
-Section 5. Gifts
+## Section 5 : Gifts
 
 The Board may accept on behalf of the Corporation any contribution, gift, bequest or devise for the general purpose of the Corporation, and any such contribution, gift, bequest, or devise is subject to the Board's acceptance.
 

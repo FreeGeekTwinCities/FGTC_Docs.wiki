@@ -122,19 +122,19 @@ The Free Geek Community Council (the “Council”) shall be organized from memb
 No person shall be denied the services or facilities of this organization or be excluded from participation or service herein because of race, age, color, sex, creed, religion, handicap, or national origin, and discrimination of any kind in respect hereof is expressly prohibited.
 
 # ARTICLE VII: DEPOSITORIES, SIGNATURES AND SEAL
-Section 1. Depositories
+## Section 1 : Depositories
 
 All funds of the Corporation shall be deposited in the name of the Corporation in such bank, banks or other financial institutions as the Board may from time to time designate and shall be drawn on checks, drafts or other orders signed on behalf of the Corporation by the Treasurer and/or such other person or persons as the Board may from time to time designate.
 
-Section 2. Contracts
+## Section 2 : Contracts
 
 All contracts, deeds and other instruments shall be signed on behalf of the Corporation by the Board Chair or by such other Officer or agent as the Board may from time to time designate.
 
-Section 3. Seal
+## Section 3 : Seal
 
 The Corporation shall have no seal.
 
-Section 4. Borrowing
+## Section 4 : Borrowing
 
 Notwithstanding any other provision in these Bylaws, no Officer or agent of this Corporation shall have authority to borrow any funds on behalf of the Corporation, or to hypothecate any assets thereof, for corporate purposes or otherwise, except as expressly stated in a resolution approved by a majority of Directors, duly entered in the minutes of the Board. No loans shall be made by the Corporation to any Director or Officer.
 

@@ -105,15 +105,16 @@ Resignation from the board must be in writing and received by the Secretary. A b
 Special meetings of the board shall be called upon the request of the chair, or one-third of the board. Notices of special meetings shall be sent out by the secretary to each board member at least two weeks in advance.
 
 # ARTICLE V : COMMITTEES
-Section 1: Committees of the Board of Directors
+
+## Section 1: Committees of the Board of Directors
 
 The Board may create one (1) or more committees of the Board of Directors. The Board may appoint Directors of the Board to serve on them or designate the method of selecting committee members. Each committee shall consist of at least one (1) Director of the Board. The Board may appoint non-Board members to Committees of the Board who have specific experience in the committee's area of responsibility. Committees of the Board shall report to the full Board and require Board consent of all actions unless specific authority has been delegated by the Board to the Committee.
 
-Section 2: Groups other than Committees of the Board
+## Section 2: Groups other than Committees of the Board
 
 Groups other than the Board and the Committees thereof may be formed on an as-needed basis by the Free Geek community. These other groups shall not have the authority to act for or on behalf of the Board.
 
-Section 3. The Free Geek Community Council
+## Section 3. The Free Geek Community Council
 
 The Free Geek Community Council (the “Council”) shall be organized from members of the Free Geek community. The function of the Council is to provide general guidance and vision to Free Geek. This includes both short term and long term vision and goals. The Council shall meet to elect members to the Board at least once per year. The Council shall not have the authority to act for or on behalf of the Board.
 
